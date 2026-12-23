@@ -1,0 +1,73 @@
+{
+  "kelas": [
+    "Bacterial Blight",
+    "Blast",
+    "Brown Spot",
+    "Tungro"
+  ],
+  "seed": 42,
+  "asal": [
+    1584,
+    1440,
+    1600,
+    1308
+  ],
+  "unik": [
+    1326,
+    960,
+    1200,
+    1308
+  ],
+  "grup": 333,
+  "latih": 3824,
+  "uji": 970,
+  "kelasLatih": [
+    1038,
+    768,
+    966,
+    1052
+  ],
+  "kelasUji": [
+    288,
+    192,
+    234,
+    256
+  ],
+  "fitur": [
+    "R_mean",
+    "R_std",
+    "G_mean",
+    "G_std",
+    "B_mean",
+    "B_std",
+    "saturasi_mean",
+    "saturasi_std",
+    "kecerahan_mean",
+    "kecerahan_std",
+    "hijau_rel_mean",
+    "hijau_rel_std",
+    "merah_rel_mean",
+    "merah_rel_std",
+    "tekstur_mean",
+    "tekstur_std",
+    "rona_0",
+    "rona_1",
+    "rona_2",
+    "rona_3",
+    "rona_4",
+    "rona_5",
+    "rona_6",
+    "rona_7",
+    "rona_8",
+    "rona_9",
+    "rona_10",
+    "rona_11",
+    "netral"
+  ],
+  "contoh": [
+    "BACTERAILBLIGHT3_007.jpg",
+    "BLAST1_026.jpg",
+    "BROWNSPOT1_007.jpg",
+    "TUNGRO1_004.jpg"
+  ]
+}

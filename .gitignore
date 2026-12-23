@@ -179,3 +179,42 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+# ==========================================
+# DETEKSIPADI - PROJECT CONFIGURATION
+# ==========================================
+
+# Dataset lokal
+/data/*
+!/data/README.md
+
+# Dataset mentah
+/dataset/
+/datasets/
+
+# Dataset formats
+*.parquet
+*.7z
+
+# Compressed files
+*.zip
+*.rar
+
+# Temporary files
+*.tmp
+*.temp
+*.part
+
+# Local VS Code settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local environment configuration
+.env.local
+.env.*.local
+
+# Local uploaded images
+/uploads/

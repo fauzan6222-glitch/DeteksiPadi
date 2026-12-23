@@ -1,0 +1,224 @@
+{
+  "kelas": [
+    "Bacterial Blight",
+    "Blast",
+    "Brown Spot",
+    "Tungro"
+  ],
+  "seed": 42,
+  "asal": [
+    1584,
+    1440,
+    1600,
+    1308
+  ],
+  "unik": [
+    1326,
+    960,
+    1200,
+    1308
+  ],
+  "grup": 333,
+  "latih": 3824,
+  "uji": 970,
+  "kelasLatih": [
+    1038,
+    768,
+    966,
+    1052
+  ],
+  "kelasUji": [
+    288,
+    192,
+    234,
+    256
+  ],
+  "fitur": [
+    "R_mean",
+    "R_std",
+    "G_mean",
+    "G_std",
+    "B_mean",
+    "B_std",
+    "saturasi_mean",
+    "saturasi_std",
+    "kecerahan_mean",
+    "kecerahan_std",
+    "hijau_rel_mean",
+    "hijau_rel_std",
+    "merah_rel_mean",
+    "merah_rel_std",
+    "tekstur_mean",
+    "tekstur_std",
+    "rona_0",
+    "rona_1",
+    "rona_2",
+    "rona_3",
+    "rona_4",
+    "rona_5",
+    "rona_6",
+    "rona_7",
+    "rona_8",
+    "rona_9",
+    "rona_10",
+    "rona_11",
+    "netral"
+  ],
+  "contoh": [
+    "BACTERAILBLIGHT3_007.jpg",
+    "BLAST1_026.jpg",
+    "BROWNSPOT1_007.jpg",
+    "TUNGRO1_004.jpg"
+  ],
+  "k": 9,
+  "hasil": {
+    "GaussianNB": {
+      "akurasi": 0.668041237113402,
+      "f1": 0.6397678947672425,
+      "benar": 648,
+      "matriks": [
+        [
+          150,
+          66,
+          60,
+          12
+        ],
+        [
+          60,
+          60,
+          60,
+          12
+        ],
+        [
+          12,
+          30,
+          192,
+          0
+        ],
+        [
+          0,
+          0,
+          10,
+          246
+        ]
+      ],
+      "rincian": {
+        "Bacterial Blight": {
+          "precision": 0.6756756756756757,
+          "recall": 0.5208333333333334,
+          "f1-score": 0.5882352941176471,
+          "support": 288.0
+        },
+        "Blast": {
+          "precision": 0.38461538461538464,
+          "recall": 0.3125,
+          "f1-score": 0.3448275862068966,
+          "support": 192.0
+        },
+        "Brown Spot": {
+          "precision": 0.5962732919254659,
+          "recall": 0.8205128205128205,
+          "f1-score": 0.6906474820143885,
+          "support": 234.0
+        },
+        "Tungro": {
+          "precision": 0.9111111111111111,
+          "recall": 0.9609375,
+          "f1-score": 0.935361216730038,
+          "support": 256.0
+        },
+        "accuracy": 0.668041237113402,
+        "macro avg": {
+          "precision": 0.6419188658319093,
+          "recall": 0.6536959134615384,
+          "f1-score": 0.6397678947672425,
+          "support": 970.0
+        },
+        "weighted avg": {
+          "precision": 0.6610444775213936,
+          "recall": 0.668041237113402,
+          "f1-score": 0.6563738593111992,
+          "support": 970.0
+        }
+      }
+    },
+    "KNN": {
+      "akurasi": 0.8577319587628865,
+      "f1": 0.837596402820882,
+      "benar": 832,
+      "matriks": [
+        [
+          264,
+          24,
+          0,
+          0
+        ],
+        [
+          48,
+          108,
+          24,
+          12
+        ],
+        [
+          0,
+          30,
+          204,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          256
+        ]
+      ],
+      "rincian": {
+        "Bacterial Blight": {
+          "precision": 0.8461538461538461,
+          "recall": 0.9166666666666666,
+          "f1-score": 0.88,
+          "support": 288.0
+        },
+        "Blast": {
+          "precision": 0.6666666666666666,
+          "recall": 0.5625,
+          "f1-score": 0.6101694915254238,
+          "support": 192.0
+        },
+        "Brown Spot": {
+          "precision": 0.8947368421052632,
+          "recall": 0.8717948717948718,
+          "f1-score": 0.8831168831168831,
+          "support": 234.0
+        },
+        "Tungro": {
+          "precision": 0.9552238805970149,
+          "recall": 1.0,
+          "f1-score": 0.9770992366412213,
+          "support": 256.0
+        },
+        "accuracy": 0.8577319587628865,
+        "macro avg": {
+          "precision": 0.8406953088806978,
+          "recall": 0.8377403846153846,
+          "f1-score": 0.837596402820882,
+          "support": 970.0
+        },
+        "weighted avg": {
+          "precision": 0.851132002245129,
+          "recall": 0.8577319587628865,
+          "f1-score": 0.8529683480436955,
+          "support": 970.0
+        }
+      }
+    }
+  },
+  "cv": {
+    "GaussianNB": 0.6835296144652945,
+    "KNN 3": 0.7779553919459932,
+    "KNN 5": 0.7776502218980699,
+    "KNN 7": 0.7784780079729589,
+    "KNN 9": 0.7787965714461236,
+    "KNN 11": 0.7757005214643728
+  }
+}

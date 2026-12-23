@@ -1,0 +1,971 @@
+file,aktual,GaussianNB,KNN
+BROWNSPOT1_165.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT4_034.jpg,Brown Spot,Blast,Blast
+BROWNSPOT3_074.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT5_019.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT5_192.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT6_086.jpg,Brown Spot,Blast,Blast
+BROWNSPOT2_105.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT4_169.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT6_093.jpg,Brown Spot,Brown Spot,Brown Spot
+brownspot_rotated_015.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT3_115.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT6_044.jpg,Brown Spot,Blast,Blast
+brownspot_orig_014.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT5_024.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT6_118.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT4_009.jpg,Brown Spot,Bacterial Blight,Brown Spot
+BROWNSPOT2_058.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT2_070.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT7_135.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT7_123.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT2_066.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT3_077.jpg,Brown Spot,Brown Spot,Brown Spot
+brownspot_orig_016.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT5_146.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT4_180.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT2_112.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT4_157.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT7_080.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT4_143.jpg,Brown Spot,Blast,Blast
+BROWNSPOT1_013.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT1_007.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT2_113.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT2_107.jpg,Brown Spot,Bacterial Blight,Brown Spot
+brownspot_rotated_016.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT6_047.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT3_116.jpg,Brown Spot,Brown Spot,Brown Spot
+brownspot_orig_017.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT6_133.jpg,Brown Spot,Blast,Blast
+BROWNSPOT4_036.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT1_173.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT2_077.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT3_066.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT6_123.jpg,Brown Spot,Brown Spot,Brown Spot
+brownspot_orig_013.jpg,Brown Spot,Brown Spot,Brown Spot
+brownspot_orig_007.jpg,Brown Spot,Brown Spot,Brown Spot
+brownspot_rotated_012.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT3_112.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT5_180.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT5_143.jpg,Brown Spot,Blast,Blast
+BROWNSPOT6_080.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT5_157.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT1_017.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT4_146.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT1_016.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT2_116.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT7_047.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT3_107.jpg,Brown Spot,Bacterial Blight,Brown Spot
+BROWNSPOT3_113.jpg,Brown Spot,Brown Spot,Brown Spot
+brownspot_rotated_013.jpg,Brown Spot,Brown Spot,Brown Spot
+brownspot_rotated_007.jpg,Brown Spot,Bacterial Blight,Brown Spot
+BROWNSPOT5_036.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT1_176.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT7_133.jpg,Brown Spot,Blast,Blast
+BROWNSPOT2_074.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT4_019.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT5_034.jpg,Brown Spot,Blast,Blast
+brownspot_rotated_005.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT3_105.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT4_192.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT7_086.jpg,Brown Spot,Blast,Blast
+BROWNSPOT1_014.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT7_093.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT7_044.jpg,Brown Spot,Blast,Blast
+BROWNSPOT2_115.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT5_169.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT5_009.jpg,Brown Spot,Bacterial Blight,Brown Spot
+BROWNSPOT6_135.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT3_070.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT3_058.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT4_024.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT7_118.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT7_157.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT4_080.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT7_143.jpg,Brown Spot,Blast,Blast
+BROWNSPOT1_112.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT7_180.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT3_017.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT6_146.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT4_123.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT1_066.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT7_036.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT2_173.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT5_133.jpg,Brown Spot,Blast,Blast
+brownspot_rotated_076.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT3_176.jpg,Brown Spot,Brown Spot,Brown Spot
+brownspot_orig_077.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT5_047.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT3_016.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT1_113.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT1_107.jpg,Brown Spot,Bacterial Blight,Brown Spot
+BROWNSPOT2_013.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT2_007.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT1_105.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT5_086.jpg,Brown Spot,Blast,Blast
+BROWNSPOT3_014.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT6_192.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT6_019.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT7_034.jpg,Brown Spot,Blast,Blast
+BROWNSPOT2_165.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT1_058.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT1_070.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT4_135.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT7_009.jpg,Brown Spot,Bacterial Blight,Brown Spot
+BROWNSPOT5_118.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT6_024.jpg,Brown Spot,Brown Spot,Brown Spot
+brownspot_orig_074.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT5_044.jpg,Brown Spot,Blast,Blast
+BROWNSPOT5_093.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT7_169.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT2_014.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT4_086.jpg,Brown Spot,Blast,Blast
+BROWNSPOT7_192.jpg,Brown Spot,Brown Spot,Brown Spot
+brownspot_orig_070.jpg,Brown Spot,Brown Spot,Brown Spot
+brownspot_orig_058.jpg,Brown Spot,Brown Spot,Brown Spot
+brownspot_rotated_065.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT3_165.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT6_034.jpg,Brown Spot,Blast,Blast
+BROWNSPOT7_019.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT1_074.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT4_118.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT7_024.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT5_135.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT6_009.jpg,Brown Spot,Bacterial Blight,Brown Spot
+BROWNSPOT6_169.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT1_115.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT4_044.jpg,Brown Spot,Blast,Blast
+BROWNSPOT4_093.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT7_146.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT2_017.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT6_143.jpg,Brown Spot,Blast,Blast
+BROWNSPOT5_080.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT6_157.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT6_180.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT5_123.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT1_077.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT4_133.jpg,Brown Spot,Blast,Blast
+BROWNSPOT2_176.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT3_173.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT6_036.jpg,Brown Spot,Brown Spot,Brown Spot
+brownspot_rotated_073.jpg,Brown Spot,Brown Spot,Brown Spot
+brownspot_orig_066.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT3_007.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT3_013.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT4_047.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT1_116.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT2_016.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT7_176.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT6_173.jpg,Brown Spot,Brown Spot,Brown Spot
+brownspot_orig_080.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT6_013.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT6_007.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT7_016.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT2_146.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT7_017.jpg,Brown Spot,Brown Spot,Brown Spot
+brownspot_rotated_080.jpg,Brown Spot,Brown Spot,Brown Spot
+brownspot_rotated_043.jpg,Brown Spot,Blast,Blast
+brownspot_rotated_057.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT2_024.jpg,Brown Spot,Brown Spot,Brown Spot
+brownspot_rotated_069.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT2_192.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT7_014.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT6_165.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT2_019.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT2_009.jpg,Brown Spot,Bacterial Blight,Brown Spot
+brownspot_orig_086.jpg,Brown Spot,Blast,Blast
+BROWNSPOT2_169.jpg,Brown Spot,Brown Spot,Brown Spot
+brownspot_rotated_092.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT6_014.jpg,Brown Spot,Brown Spot,Brown Spot
+brownspot_orig_044.jpg,Brown Spot,Blast,Blast
+brownspot_orig_093.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT2_034.jpg,Brown Spot,Blast,Blast
+BROWNSPOT7_165.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT7_173.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT2_036.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT6_176.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT6_016.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT7_007.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT7_013.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT2_180.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT2_143.jpg,Brown Spot,Blast,Blast
+BROWNSPOT2_157.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT6_017.jpg,Brown Spot,Brown Spot,Brown Spot
+brownspot_rotated_046.jpg,Brown Spot,Brown Spot,Brown Spot
+brownspot_orig_047.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT2_044.jpg,Brown Spot,Blast,Blast
+BROWNSPOT7_115.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT2_093.jpg,Brown Spot,Brown Spot,Brown Spot
+brownspot_orig_034.jpg,Brown Spot,Blast,Blast
+BROWNSPOT6_070.jpg,Brown Spot,Brown Spot,Brown Spot
+brownspot_rotated_035.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT6_058.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT2_118.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT7_074.jpg,Brown Spot,Brown Spot,Brown Spot
+brownspot_orig_009.jpg,Brown Spot,Bacterial Blight,Brown Spot
+BROWNSPOT6_105.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT2_086.jpg,Brown Spot,Blast,Blast
+BROWNSPOT7_116.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT2_047.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT6_113.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT6_107.jpg,Brown Spot,Bacterial Blight,Brown Spot
+BROWNSPOT2_133.jpg,Brown Spot,Blast,Blast
+BROWNSPOT7_077.jpg,Brown Spot,Brown Spot,Brown Spot
+brownspot_rotated_023.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT6_066.jpg,Brown Spot,Brown Spot,Brown Spot
+brownspot_orig_036.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT6_112.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT7_107.jpg,Brown Spot,Bacterial Blight,Brown Spot
+BROWNSPOT7_113.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT6_116.jpg,Brown Spot,Brown Spot,Brown Spot
+brownspot_rotated_033.jpg,Brown Spot,Blast,Blast
+BROWNSPOT7_066.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT2_123.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT6_077.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT2_080.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT7_112.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT6_115.jpg,Brown Spot,Brown Spot,Brown Spot
+brownspot_orig_019.jpg,Brown Spot,Brown Spot,Brown Spot
+brownspot_rotated_018.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT7_058.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT2_135.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT7_070.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT6_074.jpg,Brown Spot,Brown Spot,Brown Spot
+brownspot_orig_024.jpg,Brown Spot,Brown Spot,Brown Spot
+BROWNSPOT7_105.jpg,Brown Spot,Brown Spot,Brown Spot
+BLAST7_014.jpg,Blast,Blast,Blast
+BLAST5_111.JPG,Blast,Bacterial Blight,Blast
+BLAST5_065.JPG,Blast,Bacterial Blight,Blast
+BLAST8_052.jpg,Blast,Brown Spot,Blast
+BLAST8_085.jpg,Blast,Brown Spot,Brown Spot
+BLAST6_159.jpg,Blast,Bacterial Blight,Bacterial Blight
+BLAST1_131.jpg,Blast,Brown Spot,Blast
+BLAST9_043.JPG,Blast,Bacterial Blight,Blast
+BLAST4_074.jpg,Blast,Brown Spot,Bacterial Blight
+BLAST4_048.JPG,Blast,Bacterial Blight,Blast
+BLAST9_094.jpg,Blast,Blast,Blast
+BLAST9_080.jpg,Blast,Bacterial Blight,Bacterial Blight
+BLAST7_149.JPG,Blast,Tungro,Tungro
+BLAST5_070.JPG,Blast,Tungro,Tungro
+BLAST8_127.JPG,Blast,Bacterial Blight,Blast
+BLAST8_133.JPG,Blast,Brown Spot,Bacterial Blight
+BLAST2_144.JPG,Blast,Bacterial Blight,Blast
+BLAST4_115.JPG,Blast,Blast,Bacterial Blight
+BLAST9_134.jpg,Blast,Brown Spot,Blast
+BLAST1_052.jpg,Blast,Brown Spot,Blast
+BLAST2_152.jpg,Blast,Blast,Blast
+BLAST1_085.jpg,Blast,Brown Spot,Brown Spot
+BLAST5_106.jpg,Blast,Blast,Brown Spot
+BLAST8_131.jpg,Blast,Brown Spot,Blast
+BLAST3_037.JPG,Blast,Blast,Bacterial Blight
+BLAST9_054.JPG,Blast,Brown Spot,Bacterial Blight
+BLAST2_026.jpg,Blast,Blast,Brown Spot
+BLAST2_033.JPG,Blast,Bacterial Blight,Blast
+BLAST9_082.jpg,Blast,Blast,Blast
+BLAST9_055.jpg,Blast,Brown Spot,Blast
+BLAST1_133.JPG,Blast,Brown Spot,Bacterial Blight
+BLAST1_127.JPG,Blast,Bacterial Blight,Blast
+BLAST5_073.jpg,Blast,Blast,Blast
+BLAST6_007.jpg,Blast,Brown Spot,Brown Spot
+BLAST7_002.jpg,Blast,Blast,Blast
+BLAST2_153.jpg,Blast,Brown Spot,Bacterial Blight
+BLAST9_121.JPG,Blast,Bacterial Blight,Blast
+BLAST9_131.jpg,Blast,Brown Spot,Blast
+BLAST4_106.jpg,Blast,Blast,Brown Spot
+BLAST1_043.JPG,Blast,Bacterial Blight,Blast
+BLAST1_094.jpg,Blast,Blast,Blast
+BLAST1_080.jpg,Blast,Bacterial Blight,Bacterial Blight
+BLAST8_134.jpg,Blast,Brown Spot,Blast
+BLAST3_152.jpg,Blast,Blast,Blast
+BLAST8_054.JPG,Blast,Brown Spot,Bacterial Blight
+BLAST3_026.jpg,Blast,Blast,Brown Spot
+BLAST2_037.JPG,Blast,Blast,Bacterial Blight
+BLAST4_073.jpg,Blast,Blast,Blast
+BLAST8_082.jpg,Blast,Blast,Blast
+BLAST3_033.JPG,Blast,Bacterial Blight,Blast
+BLAST8_055.jpg,Blast,Brown Spot,Blast
+BLAST3_153.jpg,Blast,Brown Spot,Bacterial Blight
+BLAST6_002.jpg,Blast,Blast,Blast
+BLAST8_121.JPG,Blast,Bacterial Blight,Blast
+BLAST7_007.jpg,Blast,Brown Spot,Brown Spot
+BLAST4_111.JPG,Blast,Bacterial Blight,Blast
+BLAST1_054.JPG,Blast,Brown Spot,Bacterial Blight
+BLAST6_014.jpg,Blast,Blast,Blast
+BLAST5_048.JPG,Blast,Bacterial Blight,Blast
+BLAST5_074.jpg,Blast,Brown Spot,Bacterial Blight
+BLAST8_043.JPG,Blast,Bacterial Blight,Blast
+BLAST8_080.jpg,Blast,Bacterial Blight,Bacterial Blight
+BLAST8_094.jpg,Blast,Blast,Blast
+BLAST1_134.jpg,Blast,Brown Spot,Blast
+BLAST9_052.jpg,Blast,Brown Spot,Blast
+BLAST4_065.JPG,Blast,Bacterial Blight,Blast
+BLAST7_159.jpg,Blast,Bacterial Blight,Bacterial Blight
+BLAST9_085.jpg,Blast,Brown Spot,Brown Spot
+BLAST4_070.JPG,Blast,Tungro,Tungro
+BLAST1_121.JPG,Blast,Bacterial Blight,Blast
+BLAST6_149.JPG,Blast,Tungro,Tungro
+BLAST3_144.JPG,Blast,Bacterial Blight,Blast
+BLAST5_115.JPG,Blast,Blast,Bacterial Blight
+BLAST1_082.jpg,Blast,Blast,Blast
+BLAST1_055.jpg,Blast,Brown Spot,Blast
+BLAST9_133.JPG,Blast,Brown Spot,Bacterial Blight
+BLAST9_127.JPG,Blast,Bacterial Blight,Blast
+BLAST1_026.jpg,Blast,Blast,Brown Spot
+BLAST3_080.jpg,Blast,Bacterial Blight,Bacterial Blight
+BLAST3_094.jpg,Blast,Blast,Blast
+BLAST3_043.JPG,Blast,Bacterial Blight,Blast
+BLAST1_152.jpg,Blast,Blast,Blast
+BLAST2_085.jpg,Blast,Brown Spot,Brown Spot
+BLAST2_052.jpg,Blast,Brown Spot,Blast
+BLAST1_153.jpg,Blast,Brown Spot,Bacterial Blight
+BLAST5_007.jpg,Blast,Brown Spot,Brown Spot
+BLAST8_144.JPG,Blast,Bacterial Blight,Blast
+BLAST2_133.JPG,Blast,Brown Spot,Bacterial Blight
+BLAST2_127.JPG,Blast,Bacterial Blight,Blast
+BLAST1_033.JPG,Blast,Bacterial Blight,Blast
+BLAST2_131.jpg,Blast,Brown Spot,Blast
+BLAST7_074.jpg,Blast,Brown Spot,Bacterial Blight
+BLAST7_048.JPG,Blast,Bacterial Blight,Blast
+BLAST8_152.jpg,Blast,Blast,Blast
+BLAST5_159.jpg,Blast,Bacterial Blight,Bacterial Blight
+BLAST3_134.jpg,Blast,Brown Spot,Blast
+BLAST8_026.jpg,Blast,Blast,Brown Spot
+BLAST3_054.JPG,Blast,Brown Spot,Bacterial Blight
+BLAST9_037.JPG,Blast,Blast,Bacterial Blight
+BLAST7_115.JPG,Blast,Blast,Bacterial Blight
+BLAST1_144.JPG,Blast,Bacterial Blight,Blast
+BLAST3_055.jpg,Blast,Brown Spot,Blast
+BLAST3_082.jpg,Blast,Blast,Blast
+BLAST8_033.JPG,Blast,Bacterial Blight,Blast
+BLAST3_121.JPG,Blast,Bacterial Blight,Blast
+BLAST8_153.jpg,Blast,Brown Spot,Bacterial Blight
+BLAST9_152.jpg,Blast,Blast,Blast
+BLAST7_065.JPG,Blast,Bacterial Blight,Blast
+BLAST2_134.jpg,Blast,Brown Spot,Blast
+BLAST3_131.jpg,Blast,Brown Spot,Blast
+BLAST8_037.JPG,Blast,Blast,Bacterial Blight
+BLAST5_014.jpg,Blast,Blast,Blast
+BLAST9_026.jpg,Blast,Blast,Brown Spot
+BLAST7_111.JPG,Blast,Bacterial Blight,Blast
+BLAST2_054.JPG,Blast,Brown Spot,Bacterial Blight
+BLAST2_055.jpg,Blast,Brown Spot,Blast
+BLAST9_033.JPG,Blast,Bacterial Blight,Blast
+BLAST2_082.jpg,Blast,Blast,Blast
+BLAST5_149.JPG,Blast,Tungro,Tungro
+BLAST2_121.JPG,Blast,Bacterial Blight,Blast
+BLAST7_070.JPG,Blast,Tungro,Tungro
+BLAST9_153.jpg,Blast,Brown Spot,Bacterial Blight
+BLAST1_037.JPG,Blast,Blast,Bacterial Blight
+BLAST3_085.jpg,Blast,Brown Spot,Brown Spot
+BLAST3_052.jpg,Blast,Brown Spot,Blast
+BLAST2_094.jpg,Blast,Blast,Blast
+BLAST2_080.jpg,Blast,Bacterial Blight,Bacterial Blight
+BLAST7_106.jpg,Blast,Blast,Brown Spot
+BLAST2_043.JPG,Blast,Bacterial Blight,Blast
+BLAST5_002.jpg,Blast,Blast,Blast
+BLAST3_127.JPG,Blast,Bacterial Blight,Blast
+BLAST3_133.JPG,Blast,Brown Spot,Bacterial Blight
+BLAST7_073.jpg,Blast,Blast,Blast
+BLAST9_144.JPG,Blast,Bacterial Blight,Blast
+BLAST9_149.JPG,Blast,Tungro,Tungro
+BLAST6_133.JPG,Blast,Brown Spot,Bacterial Blight
+BLAST6_127.JPG,Blast,Bacterial Blight,Blast
+BLAST2_073.jpg,Blast,Blast,Blast
+BLAST4_037.JPG,Blast,Blast,Bacterial Blight
+BLAST9_014.jpg,Blast,Blast,Blast
+BLAST6_052.jpg,Blast,Brown Spot,Blast
+BLAST8_159.jpg,Blast,Bacterial Blight,Bacterial Blight
+BLAST6_085.jpg,Blast,Brown Spot,Brown Spot
+BLAST2_106.jpg,Blast,Blast,Brown Spot
+BLAST8_007.jpg,Blast,Brown Spot,Brown Spot
+BLAST9_002.jpg,Blast,Blast,Blast
+BLAST2_070.JPG,Blast,Tungro,Tungro
+BLAST2_065.JPG,Blast,Bacterial Blight,Blast
+BLAST6_131.jpg,Blast,Brown Spot,Blast
+BLAST2_111.JPG,Blast,Bacterial Blight,Blast
+BLAST4_144.JPG,Blast,Bacterial Blight,Blast
+BLAST2_115.JPG,Blast,Blast,Bacterial Blight
+BLAST6_082.jpg,Blast,Blast,Blast
+BLAST6_055.jpg,Blast,Brown Spot,Blast
+BLAST8_002.jpg,Blast,Blast,Blast
+BLAST6_121.JPG,Blast,Bacterial Blight,Blast
+BLAST9_007.jpg,Blast,Brown Spot,Brown Spot
+BLAST2_074.jpg,Blast,Brown Spot,Bacterial Blight
+BLAST2_048.JPG,Blast,Bacterial Blight,Blast
+BLAST6_134.jpg,Blast,Brown Spot,Blast
+BLAST6_054.JPG,Blast,Brown Spot,Bacterial Blight
+BLAST4_153.jpg,Blast,Brown Spot,Bacterial Blight
+BLAST8_149.JPG,Blast,Tungro,Tungro
+BLAST4_033.JPG,Blast,Bacterial Blight,Blast
+BLAST4_026.jpg,Blast,Blast,Brown Spot
+BLAST8_014.jpg,Blast,Blast,Blast
+BLAST6_043.JPG,Blast,Bacterial Blight,Blast
+BLAST6_094.jpg,Blast,Blast,Blast
+BLAST6_080.jpg,Blast,Bacterial Blight,Bacterial Blight
+BLAST4_152.jpg,Blast,Blast,Blast
+BLAST9_159.jpg,Blast,Bacterial Blight,Bacterial Blight
+BLAST8_073.jpg,Blast,Blast,Blast
+BLAST8_106.jpg,Blast,Blast,Brown Spot
+BLAST2_159.jpg,Blast,Bacterial Blight,Bacterial Blight
+BLAST9_115.JPG,Blast,Blast,Bacterial Blight
+BLAST8_070.JPG,Blast,Tungro,Tungro
+BLAST2_007.jpg,Blast,Brown Spot,Brown Spot
+BLAST9_048.JPG,Blast,Bacterial Blight,Blast
+BLAST9_074.jpg,Blast,Brown Spot,Bacterial Blight
+BLAST8_065.JPG,Blast,Bacterial Blight,Blast
+BLAST8_111.JPG,Blast,Bacterial Blight,Blast
+BLAST8_115.JPG,Blast,Blast,Bacterial Blight
+BLAST9_070.JPG,Blast,Tungro,Tungro
+BLAST2_002.jpg,Blast,Blast,Blast
+BLAST9_065.JPG,Blast,Bacterial Blight,Blast
+BLAST8_074.jpg,Blast,Brown Spot,Bacterial Blight
+BLAST8_048.JPG,Blast,Bacterial Blight,Blast
+BLAST9_111.JPG,Blast,Bacterial Blight,Blast
+BLAST2_149.JPG,Blast,Tungro,Tungro
+BLAST9_073.jpg,Blast,Blast,Blast
+BLAST2_014.jpg,Blast,Blast,Blast
+BLAST9_106.jpg,Blast,Blast,Brown Spot
+BACTERIALBLIGHT1_252.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT1_093.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT2_144.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT5_123.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT1_050.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT_051.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT_079.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT1_118.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT3_012.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERAILBLIGHT5_241.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT4_085.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERAILBLIGHT3_210.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERIALBLIGHT_252.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT3_239.JPG,Bacterial Blight,Tungro,Bacterial Blight
+BACTERAILBLIGHT5_254.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT3_013.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERAILBLIGHT3_007.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT_050.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT_093.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT1_079.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT_118.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT1_051.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT5_120.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT3_165.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERIALBLIGHT2_033.jpg,Bacterial Blight,Blast,Blast
+BACTERAILBLIGHT5_068.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT_085.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERAILBLIGHT5_083.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERAILBLIGHT3_011.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERIALBLIGHT2_231.JPG,Bacterial Blight,Blast,Bacterial Blight
+BACTERAILBLIGHT4_079.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT4_051.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT2_219.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT4_093.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT5_257.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT4_050.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT4_252.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT2_032.jpg,Bacterial Blight,Blast,Blast
+BACTERAILBLIGHT5_135.JPG,Bacterial Blight,Blast,Bacterial Blight
+BACTERIALBLIGHT1_085.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERAILBLIGHT4_118.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT4_120.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT1_254.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT2_142.JPG,Bacterial Blight,Tungro,Bacterial Blight
+BACTERAILBLIGHT3_160.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT2_181.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERIALBLIGHT_123.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT5_051.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT5_079.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT2_022.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT3_014.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERAILBLIGHT3_028.jpg,Bacterial Blight,Blast,Bacterial Blight
+BACTERAILBLIGHT4_068.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT3_216.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT_241.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT_254.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT2_235.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT5_252.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT1_123.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT3_029.jpg,Bacterial Blight,Blast,Bacterial Blight
+BACTERAILBLIGHT5_093.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT5_050.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT4_257.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT5_118.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT2_157.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT1_241.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT4_135.JPG,Bacterial Blight,Blast,Bacterial Blight
+BACTERAILBLIGHT4_123.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT1_257.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT2_155.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT3_177.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT_120.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT4_241.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT2_021.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT_068.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT1_135.JPG,Bacterial Blight,Blast,Bacterial Blight
+BACTERIALBLIGHT2_237.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT3_201.jpg,Bacterial Blight,Blast,Blast
+BACTERIALBLIGHT_257.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT3_214.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT1_120.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT4_254.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT2_008.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT2_197.jpg,Bacterial Blight,Blast,Bacterial Blight
+BACTERIALBLIGHT_135.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT1_068.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT3_189.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT2_168.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERIALBLIGHT1_231.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT1_219.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT1_033.jpg,Bacterial Blight,Blast,Blast
+BACTERAILBLIGHT3_139.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT5_197.jpg,Bacterial Blight,Blast,Bacterial Blight
+BACTERAILBLIGHT3_105.jpg,Bacterial Blight,Blast,Blast
+BACTERAILBLIGHT5_008.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT_032.jpg,Bacterial Blight,Blast,Blast
+BACTERIALBLIGHT_219.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT_231.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT5_237.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT_033.jpg,Bacterial Blight,Blast,Blast
+BACTERAILBLIGHT5_021.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT1_032.jpg,Bacterial Blight,Blast,Blast
+BACTERAILBLIGHT5_169.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERAILBLIGHT4_144.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT2_050.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT2_093.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT1_144.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT2_252.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT4_032.jpg,Bacterial Blight,Blast,Blast
+BACTERAILBLIGHT5_235.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT4_033.jpg,Bacterial Blight,Blast,Blast
+BACTERAILBLIGHT3_067.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT2_079.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT5_022.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT4_231.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT4_219.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT2_051.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT_144.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT5_142.JPG,Bacterial Blight,Tungro,Bacterial Blight
+BACTERIALBLIGHT1_237.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT2_135.JPG,Bacterial Blight,Blast,Bacterial Blight
+BACTERIALBLIGHT_197.jpg,Bacterial Blight,Blast,Bacterial Blight
+BACTERIALBLIGHT1_021.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT4_235.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT5_032.jpg,Bacterial Blight,Blast,Blast
+BACTERIALBLIGHT_008.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT1_169.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERAILBLIGHT3_063.jpg,Bacterial Blight,Blast,Bacterial Blight
+BACTERIALBLIGHT2_257.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT_237.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT5_219.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT5_231.JPG,Bacterial Blight,Blast,Bacterial Blight
+BACTERAILBLIGHT4_022.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT_021.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT3_062.jpg,Bacterial Blight,Blast,Bacterial Blight
+BACTERIALBLIGHT1_197.jpg,Bacterial Blight,Blast,Bacterial Blight
+BACTERAILBLIGHT5_033.jpg,Bacterial Blight,Blast,Blast
+BACTERIALBLIGHT2_068.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT1_008.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT_169.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERAILBLIGHT4_181.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERAILBLIGHT4_142.JPG,Bacterial Blight,Tungro,Bacterial Blight
+BACTERAILBLIGHT4_197.jpg,Bacterial Blight,Blast,Bacterial Blight
+BACTERAILBLIGHT3_114.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERIALBLIGHT1_022.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT1_142.JPG,Bacterial Blight,Tungro,Bacterial Blight
+BACTERAILBLIGHT4_008.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT2_254.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT3_262.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERIALBLIGHT_235.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT2_241.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT4_021.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT_022.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT4_237.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT_142.JPG,Bacterial Blight,Tungro,Bacterial Blight
+BACTERAILBLIGHT3_101.jpg,Bacterial Blight,Blast,Bacterial Blight
+BACTERIALBLIGHT2_123.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT5_144.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT1_235.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT1_210.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERIALBLIGHT1_012.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERAILBLIGHT3_118.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT5_029.jpg,Bacterial Blight,Blast,Bacterial Blight
+BACTERAILBLIGHT3_093.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT_007.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT_013.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERAILBLIGHT3_050.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT_239.JPG,Bacterial Blight,Tungro,Bacterial Blight
+BACTERIALBLIGHT_210.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERAILBLIGHT4_011.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERAILBLIGHT3_051.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT_012.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERAILBLIGHT3_079.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT5_014.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERIALBLIGHT2_067.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT5_028.jpg,Bacterial Blight,Blast,Bacterial Blight
+BACTERIALBLIGHT1_007.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT1_013.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERIALBLIGHT1_239.JPG,Bacterial Blight,Tungro,Bacterial Blight
+BACTERAILBLIGHT4_165.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERIALBLIGHT2_105.jpg,Bacterial Blight,Blast,Blast
+BACTERIALBLIGHT2_139.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT5_189.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT1_011.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERAILBLIGHT4_239.JPG,Bacterial Blight,Tungro,Bacterial Blight
+BACTERIALBLIGHT1_165.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERAILBLIGHT4_013.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERAILBLIGHT4_007.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT4_012.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERAILBLIGHT5_201.jpg,Bacterial Blight,Blast,Blast
+BACTERIALBLIGHT_011.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERAILBLIGHT3_085.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERAILBLIGHT4_210.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERIALBLIGHT_165.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERAILBLIGHT5_177.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT4_189.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT2_114.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERIALBLIGHT1_028.jpg,Bacterial Blight,Blast,Bacterial Blight
+BACTERIALBLIGHT1_014.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERAILBLIGHT5_007.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT5_013.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERIALBLIGHT_029.jpg,Bacterial Blight,Blast,Bacterial Blight
+BACTERAILBLIGHT5_239.JPG,Bacterial Blight,Tungro,Bacterial Blight
+BACTERIALBLIGHT2_262.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERAILBLIGHT3_241.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT5_210.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERIALBLIGHT_014.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERIALBLIGHT_028.jpg,Bacterial Blight,Blast,Bacterial Blight
+BACTERAILBLIGHT4_201.jpg,Bacterial Blight,Blast,Blast
+BACTERAILBLIGHT5_012.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERIALBLIGHT1_029.jpg,Bacterial Blight,Blast,Bacterial Blight
+BACTERIALBLIGHT2_101.jpg,Bacterial Blight,Blast,Bacterial Blight
+BACTERAILBLIGHT4_177.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT1_201.jpg,Bacterial Blight,Blast,Blast
+BACTERIALBLIGHT_189.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT3_135.JPG,Bacterial Blight,Blast,Bacterial Blight
+BACTERIALBLIGHT2_063.jpg,Bacterial Blight,Blast,Bacterial Blight
+BACTERIALBLIGHT1_177.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT4_029.jpg,Bacterial Blight,Blast,Bacterial Blight
+BACTERAILBLIGHT3_257.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT_201.jpg,Bacterial Blight,Blast,Blast
+BACTERAILBLIGHT4_028.jpg,Bacterial Blight,Blast,Bacterial Blight
+BACTERAILBLIGHT4_014.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERAILBLIGHT3_068.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT2_062.jpg,Bacterial Blight,Blast,Bacterial Blight
+BACTERIALBLIGHT1_189.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT5_011.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERIALBLIGHT_177.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT3_120.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT5_165.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERIALBLIGHT2_165.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERIALBLIGHT2_011.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERAILBLIGHT5_062.jpg,Bacterial Blight,Blast,Bacterial Blight
+BACTERIALBLIGHT1_105.jpg,Bacterial Blight,Blast,Blast
+BACTERIALBLIGHT1_139.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT3_033.jpg,Bacterial Blight,Blast,Blast
+BACTERAILBLIGHT4_067.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT3_219.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT3_231.JPG,Bacterial Blight,Blast,Bacterial Blight
+BACTERAILBLIGHT3_032.jpg,Bacterial Blight,Blast,Blast
+BACTERAILBLIGHT5_063.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT_139.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT_105.jpg,Bacterial Blight,Blast,Blast
+BACTERAILBLIGHT5_101.jpg,Bacterial Blight,Blast,Bacterial Blight
+BACTERAILBLIGHT3_144.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT2_012.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERIALBLIGHT_067.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT2_210.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERIALBLIGHT2_239.JPG,Bacterial Blight,Tungro,Bacterial Blight
+BACTERAILBLIGHT5_262.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERIALBLIGHT2_007.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT2_013.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERIALBLIGHT1_067.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT5_114.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERAILBLIGHT4_105.jpg,Bacterial Blight,Blast,Blast
+BACTERAILBLIGHT4_139.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT4_101.jpg,Bacterial Blight,Blast,Bacterial Blight
+BACTERIALBLIGHT2_177.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT1_063.jpg,Bacterial Blight,Blast,Bacterial Blight
+BACTERAILBLIGHT3_169.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERAILBLIGHT3_021.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT_062.jpg,Bacterial Blight,Blast,Bacterial Blight
+BACTERIALBLIGHT2_201.jpg,Bacterial Blight,Blast,Blast
+BACTERAILBLIGHT3_237.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT_063.jpg,Bacterial Blight,Blast,Bacterial Blight
+BACTERAILBLIGHT3_008.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT4_262.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERIALBLIGHT1_062.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT2_189.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT5_139.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT5_105.jpg,Bacterial Blight,Blast,Blast
+BACTERAILBLIGHT3_197.jpg,Bacterial Blight,Blast,Bacterial Blight
+BACTERAILBLIGHT4_114.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERIALBLIGHT1_262.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERAILBLIGHT3_142.JPG,Bacterial Blight,Tungro,Bacterial Blight
+BACTERIALBLIGHT_101.jpg,Bacterial Blight,Blast,Bacterial Blight
+BACTERAILBLIGHT5_067.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT2_028.jpg,Bacterial Blight,Blast,Bacterial Blight
+BACTERIALBLIGHT2_014.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERAILBLIGHT3_022.jpg,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERIALBLIGHT1_114.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERAILBLIGHT4_062.jpg,Bacterial Blight,Blast,Bacterial Blight
+BACTERIALBLIGHT_262.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+BACTERAILBLIGHT3_235.JPG,Bacterial Blight,Bacterial Blight,Bacterial Blight
+BACTERAILBLIGHT4_063.jpg,Bacterial Blight,Blast,Bacterial Blight
+BACTERIALBLIGHT1_101.jpg,Bacterial Blight,Blast,Bacterial Blight
+BACTERIALBLIGHT2_029.jpg,Bacterial Blight,Blast,Bacterial Blight
+BACTERIALBLIGHT_114.jpg,Bacterial Blight,Brown Spot,Bacterial Blight
+TUNGRO3_255.JPG,Tungro,Tungro,Tungro
+TUNGRO4_201.JPG,Tungro,Tungro,Tungro
+TUNGRO3_043.jpg,Tungro,Tungro,Tungro
+TUNGRO3_123.JPG,Tungro,Tungro,Tungro
+TUNGRO3_137.JPG,Tungro,Tungro,Tungro
+TUNGRO2_126.JPG,Tungro,Tungro,Tungro
+TUNGRO2_127.JPG,Tungro,Tungro,Tungro
+TUNGRO2_133.JPG,Tungro,Tungro,Tungro
+TUNGRO1_033.jpg,Tungro,Tungro,Tungro
+TUNGRO3_136.JPG,Tungro,Tungro,Tungro
+TUNGRO3_122.JPG,Tungro,Tungro,Tungro
+TUNGRO5_76.JPG,Tungro,Tungro,Tungro
+TUNGRO5_173.JPG,Tungro,Tungro,Tungro
+TUNGRO2_251.JPG,Tungro,Tungro,Tungro
+TUNGRO3_240.JPG,Tungro,Tungro,Tungro
+TUNGRO3_254.JPG,Tungro,Tungro,Tungro
+TUNGRO4_016.jpg,Tungro,Brown Spot,Tungro
+TUNGRO2_079.jpg,Tungro,Tungro,Tungro
+TUNGRO3_256.JPG,Tungro,Tungro,Tungro
+TUNGRO4_202.JPG,Tungro,Tungro,Tungro
+TUNGRO2_253.JPG,Tungro,Tungro,Tungro
+TUNGRO3_040.jpg,Tungro,Tungro,Tungro
+TUNGRO3_054.jpg,Tungro,Tungro,Tungro
+TUNGRO1_233.JPG,Tungro,Tungro,Tungro
+TUNGRO3_134.JPG,Tungro,Tungro,Tungro
+TUNGRO3_120.JPG,Tungro,Tungro,Tungro
+TUNGRO2_119.JPG,Tungro,Tungro,Tungro
+TUNGRO2_125.JPG,Tungro,Tungro,Tungro
+TUNGRO2_124.JPG,Tungro,Tungro,Tungro
+TUNGRO2_118.JPG,Tungro,Tungro,Tungro
+TUNGRO3_121.JPG,Tungro,Tungro,Tungro
+TUNGRO3_135.JPG,Tungro,Tungro,Tungro
+TUNGRO1_232.JPG,Tungro,Tungro,Tungro
+TUNGRO5_75.JPG,Tungro,Tungro,Tungro
+TUNGRO5_158.jpg,Tungro,Tungro,Tungro
+TUNGRO2_252.JPG,Tungro,Tungro,Tungro
+TUNGRO4_203.JPG,Tungro,Tungro,Tungro
+TUNGRO4_015.jpg,Tungro,Brown Spot,Tungro
+TUNGRO1_140.JPG,Tungro,Tungro,Tungro
+TUNGRO4_039.jpg,Tungro,Tungro,Tungro
+TUNGRO2_054.jpg,Tungro,Tungro,Tungro
+TUNGRO2_040.jpg,Tungro,Tungro,Tungro
+TUNGRO3_253.JPG,Tungro,Tungro,Tungro
+TUNGRO2_256.JPG,Tungro,Tungro,Tungro
+TUNGRO3_079.jpg,Tungro,Tungro,Tungro
+TUNGRO5_71.JPG,Tungro,Tungro,Tungro
+TUNGRO5_174.JPG,Tungro,Tungro,Tungro
+TUNGRO1_236.JPG,Tungro,Tungro,Tungro
+TUNGRO3_125.JPG,Tungro,Tungro,Tungro
+TUNGRO3_119.JPG,Tungro,Tungro,Tungro
+TUNGRO2_120.JPG,Tungro,Tungro,Tungro
+TUNGRO2_134.JPG,Tungro,Tungro,Tungro
+TUNGRO2_135.JPG,Tungro,Tungro,Tungro
+TUNGRO2_121.JPG,Tungro,Tungro,Tungro
+TUNGRO3_118.JPG,Tungro,Tungro,Tungro
+TUNGRO3_124.JPG,Tungro,Tungro,Tungro
+TUNGRO5_175.JPG,Tungro,Tungro,Tungro
+TUNGRO1_237.JPG,Tungro,Tungro,Tungro
+TUNGRO5_161.jpg,Tungro,Tungro,Tungro
+TUNGRO4_206.JPG,Tungro,Tungro,Tungro
+TUNGRO3_252.JPG,Tungro,Tungro,Tungro
+TUNGRO4_038.jpg,Tungro,Tungro,Tungro
+TUNGRO1_141.JPG,Tungro,Tungro,Tungro
+TUNGRO4_004.jpg,Tungro,Tungro,Tungro
+TUNGRO2_043.jpg,Tungro,Tungro,Tungro
+TUNGRO4_204.JPG,Tungro,Tungro,Tungro
+TUNGRO4_238.JPG,Tungro,Tungro,Tungro
+TUNGRO2_255.JPG,Tungro,Tungro,Tungro
+TUNGRO1_235.JPG,Tungro,Tungro,Tungro
+TUNGRO5_72.JPG,Tungro,Tungro,Tungro
+TUNGRO3_126.JPG,Tungro,Tungro,Tungro
+TUNGRO5_188.JPG,Tungro,Tungro,Tungro
+TUNGRO2_137.JPG,Tungro,Tungro,Tungro
+TUNGRO2_123.JPG,Tungro,Tungro,Tungro
+TUNGRO2_122.JPG,Tungro,Tungro,Tungro
+TUNGRO2_136.JPG,Tungro,Tungro,Tungro
+TUNGRO3_133.JPG,Tungro,Tungro,Tungro
+TUNGRO3_127.JPG,Tungro,Tungro,Tungro
+TUNGRO1_234.JPG,Tungro,Tungro,Tungro
+TUNGRO5_176.JPG,Tungro,Tungro,Tungro
+TUNGRO2_254.JPG,Tungro,Tungro,Tungro
+TUNGRO2_240.JPG,Tungro,Tungro,Tungro
+TUNGRO4_239.JPG,Tungro,Tungro,Tungro
+TUNGRO4_205.JPG,Tungro,Tungro,Tungro
+TUNGRO3_251.JPG,Tungro,Tungro,Tungro
+TUNGRO4_007.jpg,Tungro,Tungro,Tungro
+TUNGRO1_142.JPG,Tungro,Tungro,Tungro
+TUNGRO1_119.JPG,Tungro,Tungro,Tungro
+TUNGRO1_125.JPG,Tungro,Tungro,Tungro
+TUNGRO3_236.JPG,Tungro,Tungro,Tungro
+TUNGRO2_233.JPG,Tungro,Tungro,Tungro
+TUNGRO1_253.JPG,Tungro,Tungro,Tungro
+TUNGRO3_140.JPG,Tungro,Tungro,Tungro
+TUNGRO1_079.jpg,Tungro,Tungro,Tungro
+TUNGRO3_141.JPG,Tungro,Tungro,Tungro
+TUNGRO1_252.JPG,Tungro,Tungro,Tungro
+TUNGRO5_138.JPG,Tungro,Tungro,Tungro
+TUNGRO2_232.JPG,Tungro,Tungro,Tungro
+TUNGRO3_237.JPG,Tungro,Tungro,Tungro
+TUNGRO1_124.JPG,Tungro,Tungro,Tungro
+TUNGRO1_118.JPG,Tungro,Tungro,Tungro
+TUNGRO1_126.JPG,Tungro,Tungro,Tungro
+TUNGRO3_235.JPG,Tungro,Tungro,Tungro
+TUNGRO4_117.JPG,Tungro,Tungro,Tungro
+TUNGRO3_142.JPG,Tungro,Tungro,Tungro
+TUNGRO1_251.JPG,Tungro,Tungro,Tungro
+TUNGRO5_107.jpg,Tungro,Tungro,Tungro
+TUNGRO3_234.JPG,Tungro,Tungro,Tungro
+TUNGRO2_033.jpg,Tungro,Tungro,Tungro
+TUNGRO1_127.JPG,Tungro,Tungro,Tungro
+TUNGRO1_133.JPG,Tungro,Tungro,Tungro
+TUNGRO1_137.JPG,Tungro,Tungro,Tungro
+TUNGRO1_123.JPG,Tungro,Tungro,Tungro
+TUNGRO2_235.JPG,Tungro,Tungro,Tungro
+TUNGRO1_255.JPG,Tungro,Tungro,Tungro
+TUNGRO1_043.jpg,Tungro,Tungro,Tungro
+TUNGRO2_142.JPG,Tungro,Tungro,Tungro
+TUNGRO1_254.JPG,Tungro,Tungro,Tungro
+TUNGRO5_102.jpg,Tungro,Tungro,Tungro
+TUNGRO1_240.JPG,Tungro,Tungro,Tungro
+TUNGRO3_033.jpg,Tungro,Tungro,Tungro
+TUNGRO2_234.JPG,Tungro,Tungro,Tungro
+TUNGRO1_122.JPG,Tungro,Tungro,Tungro
+TUNGRO1_136.JPG,Tungro,Tungro,Tungro
+TUNGRO1_120.JPG,Tungro,Tungro,Tungro
+TUNGRO1_134.JPG,Tungro,Tungro,Tungro
+TUNGRO4_059.jpg,Tungro,Tungro,Tungro
+TUNGRO3_233.JPG,Tungro,Tungro,Tungro
+TUNGRO2_236.JPG,Tungro,Tungro,Tungro
+TUNGRO1_256.JPG,Tungro,Tungro,Tungro
+TUNGRO1_054.jpg,Tungro,Tungro,Tungro
+TUNGRO1_040.jpg,Tungro,Tungro,Tungro
+TUNGRO4_139.JPG,Tungro,Tungro,Tungro
+TUNGRO2_140.JPG,Tungro,Tungro,Tungro
+TUNGRO2_141.JPG,Tungro,Tungro,Tungro
+TUNGRO5_9.jpg,Tungro,Tungro,Tungro
+TUNGRO4_138.JPG,Tungro,Tungro,Tungro
+TUNGRO2_237.JPG,Tungro,Tungro,Tungro
+TUNGRO3_232.JPG,Tungro,Tungro,Tungro
+TUNGRO1_135.JPG,Tungro,Tungro,Tungro
+TUNGRO1_121.JPG,Tungro,Tungro,Tungro
+TUNGRO1_138.JPG,Tungro,Tungro,Tungro
+TUNGRO2_038.jpg,Tungro,Tungro,Tungro
+TUNGRO2_004.jpg,Tungro,Tungro,Tungro
+TUNGRO3_203.JPG,Tungro,Tungro,Tungro
+TUNGRO2_206.JPG,Tungro,Tungro,Tungro
+TUNGRO3_015.jpg,Tungro,Brown Spot,Tungro
+TUNGRO5_21.JPG,Tungro,Tungro,Tungro
+TUNGRO4_121.JPG,Tungro,Tungro,Tungro
+TUNGRO4_135.JPG,Tungro,Tungro,Tungro
+TUNGRO4_134.JPG,Tungro,Tungro,Tungro
+TUNGRO4_120.JPG,Tungro,Tungro,Tungro
+TUNGRO1_059.jpg,Tungro,Tungro,Tungro
+TUNGRO5_125.JPG,Tungro,Tungro,Tungro
+TUNGRO4_256.JPG,Tungro,Tungro,Tungro
+TUNGRO3_202.JPG,Tungro,Tungro,Tungro
+TUNGRO2_039.jpg,Tungro,Tungro,Tungro
+TUNGRO4_040.jpg,Tungro,Tungro,Tungro
+TUNGRO4_054.jpg,Tungro,Tungro,Tungro
+TUNGRO1_139.JPG,Tungro,Tungro,Tungro
+TUNGRO2_007.jpg,Tungro,Tungro,Tungro
+TUNGRO4_240.JPG,Tungro,Tungro,Tungro
+TUNGRO4_254.JPG,Tungro,Tungro,Tungro
+TUNGRO2_239.JPG,Tungro,Tungro,Tungro
+TUNGRO2_205.JPG,Tungro,Tungro,Tungro
+TUNGRO3_016.jpg,Tungro,Brown Spot,Tungro
+TUNGRO5_22.JPG,Tungro,Tungro,Tungro
+TUNGRO4_136.JPG,Tungro,Tungro,Tungro
+TUNGRO4_122.JPG,Tungro,Tungro,Tungro
+TUNGRO5_7.jpg,Tungro,Tungro,Tungro
+TUNGRO5_6.jpg,Tungro,Tungro,Tungro
+TUNGRO4_123.JPG,Tungro,Tungro,Tungro
+TUNGRO4_137.JPG,Tungro,Tungro,Tungro
+TUNGRO5_126.JPG,Tungro,Tungro,Tungro
+TUNGRO2_204.JPG,Tungro,Tungro,Tungro
+TUNGRO2_238.JPG,Tungro,Tungro,Tungro
+TUNGRO4_255.JPG,Tungro,Tungro,Tungro
+TUNGRO3_201.JPG,Tungro,Tungro,Tungro
+TUNGRO4_043.jpg,Tungro,Tungro,Tungro
+TUNGRO2_016.jpg,Tungro,Brown Spot,Tungro
+TUNGRO3_205.JPG,Tungro,Tungro,Tungro
+TUNGRO3_239.JPG,Tungro,Tungro,Tungro
+TUNGRO4_251.JPG,Tungro,Tungro,Tungro
+TUNGRO3_007.jpg,Tungro,Tungro,Tungro
+TUNGRO5_122.JPG,Tungro,Tungro,Tungro
+TUNGRO4_133.JPG,Tungro,Tungro,Tungro
+TUNGRO4_127.JPG,Tungro,Tungro,Tungro
+TUNGRO4_126.JPG,Tungro,Tungro,Tungro
+TUNGRO5_137.JPG,Tungro,Tungro,Tungro
+TUNGRO5_123.JPG,Tungro,Tungro,Tungro
+TUNGRO2_201.JPG,Tungro,Tungro,Tungro
+TUNGRO3_238.JPG,Tungro,Tungro,Tungro
+TUNGRO3_204.JPG,Tungro,Tungro,Tungro
+TUNGRO1_117.JPG,Tungro,Tungro,Tungro
+TUNGRO2_015.jpg,Tungro,Brown Spot,Tungro
+TUNGRO3_206.JPG,Tungro,Tungro,Tungro
+TUNGRO4_252.JPG,Tungro,Tungro,Tungro
+TUNGRO2_203.JPG,Tungro,Tungro,Tungro
+TUNGRO3_004.jpg,Tungro,Tungro,Tungro
+TUNGRO3_038.jpg,Tungro,Tungro,Tungro
+TUNGRO4_124.JPG,Tungro,Tungro,Tungro
+TUNGRO4_118.JPG,Tungro,Tungro,Tungro
+TUNGRO4_119.JPG,Tungro,Tungro,Tungro
+TUNGRO4_125.JPG,Tungro,Tungro,Tungro
+TUNGRO5_108.jpg,Tungro,Tungro,Tungro
+TUNGRO5_25.JPG,Tungro,Tungro,Tungro
+TUNGRO3_039.jpg,Tungro,Tungro,Tungro
+TUNGRO2_202.JPG,Tungro,Tungro,Tungro
+TUNGRO4_253.JPG,Tungro,Tungro,Tungro
+TUNGRO4_079.jpg,Tungro,Tungro,Tungro
+TUNGRO4_234.JPG,Tungro,Tungro,Tungro
+TUNGRO1_239.JPG,Tungro,Tungro,Tungro
+TUNGRO5_153.jpg,Tungro,Brown Spot,Tungro
+TUNGRO1_205.JPG,Tungro,Tungro,Tungro
+TUNGRO4_142.JPG,Tungro,Tungro,Tungro
+TUNGRO1_007.jpg,Tungro,Tungro,Tungro
+TUNGRO3_117.JPG,Tungro,Tungro,Tungro
+TUNGRO5_94.JPG,Tungro,Tungro,Tungro
+TUNGRO1_204.JPG,Tungro,Tungro,Tungro
+TUNGRO1_238.JPG,Tungro,Tungro,Tungro
+TUNGRO4_235.JPG,Tungro,Tungro,Tungro
+TUNGRO4_237.JPG,Tungro,Tungro,Tungro
+TUNGRO5_144.JPG,Tungro,Tungro,Tungro
+TUNGRO1_206.JPG,Tungro,Tungro,Tungro
+TUNGRO5_96.JPG,Tungro,Tungro,Tungro
+TUNGRO5_187.JPG,Tungro,Tungro,Tungro
+TUNGRO5_193.JPG,Tungro,Tungro,Tungro
+TUNGRO1_038.jpg,Tungro,Tungro,Tungro
+TUNGRO1_004.jpg,Tungro,Tungro,Tungro
+TUNGRO4_141.JPG,Tungro,Tungro,Tungro
+TUNGRO2_138.JPG,Tungro,Tungro,Tungro
+TUNGRO2_139.JPG,Tungro,Tungro,Tungro
+TUNGRO4_140.JPG,Tungro,Tungro,Tungro
+TUNGRO1_039.jpg,Tungro,Tungro,Tungro
+TUNGRO5_151.jpg,Tungro,Tungro,Tungro
+TUNGRO4_236.JPG,Tungro,Tungro,Tungro
+TUNGRO2_059.jpg,Tungro,Tungro,Tungro
+TUNGRO4_232.JPG,Tungro,Tungro,Tungro
+TUNGRO1_203.JPG,Tungro,Tungro,Tungro
+TUNGRO5_93.JPG,Tungro,Tungro,Tungro
+TUNGRO5_87.JPG,Tungro,Tungro,Tungro
+TUNGRO3_138.JPG,Tungro,Tungro,Tungro
+TUNGRO1_015.jpg,Tungro,Brown Spot,Tungro
+TUNGRO3_139.JPG,Tungro,Tungro,Tungro
+TUNGRO5_45.JPG,Tungro,Tungro,Tungro
+TUNGRO5_154.jpg,Tungro,Brown Spot,Tungro
+TUNGRO1_202.JPG,Tungro,Tungro,Tungro
+TUNGRO3_059.jpg,Tungro,Tungro,Tungro
+TUNGRO4_233.JPG,Tungro,Tungro,Tungro
+TUNGRO4_033.jpg,Tungro,Tungro,Tungro
+TUNGRO1_016.jpg,Tungro,Brown Spot,Tungro
+TUNGRO2_117.JPG,Tungro,Tungro,Tungro
+TUNGRO5_194.JPG,Tungro,Tungro,Tungro
+TUNGRO5_143.JPG,Tungro,Tungro,Tungro
+TUNGRO1_201.JPG,Tungro,Tungro,Tungro
+TUNGRO5_46.JPG,Tungro,Tungro,Tungro

@@ -1,5 +1,6 @@
 """Pemeriksaan citra, deduplikasi, grup, pembagian dan ekstraksi tanpa melatih model."""
 import hashlib,io,json
+from pathlib import Path
 import numpy as np
 from sklearn.model_selection import train_test_split
 from .konfigurasi import HASIL,WEB,KELAS,SEED,simpan_csv
@@ -53,7 +54,7 @@ def audit(rows):
         assert y[i]==y[j], "Foto mirip lintas label, tinjau secara manual."
         if grup[i]!=grup[j]:
             grup[grup==grup[i]]=grup[j]
-    print("Grup visual per kelas:",[len(np.unique(grup[y==j])) for j in range(4)],flush=True)
+    print("Grup visual per kelas:",[len(np.unique(grup[y==j])) for j in range(len(KELAS))],flush=True)
     return foto,list(unik),grup,y
 
 def main():
@@ -61,8 +62,20 @@ def main():
         folder.mkdir(parents=True,exist_ok=True)
     rows=baca_data()
     foto,hashes,grup,y=audit(rows)
-    u,idx=np.unique(grup,return_index=True)
-    train_id,test_id=train_test_split(u,test_size=0.2,stratify=y[idx],random_state=SEED)
+    # Nomor komponen dari pohon jarak dapat berubah saat gambar ditambahkan.
+    # Beri ID berdasarkan indeks terkecil dan pertahankan 970 foto uji awal.
+    _, pertama, posisi = np.unique(grup, return_index=True, return_inverse=True)
+    grup = pertama[posisi]
+    u, idx = np.unique(grup, return_index=True)
+    sehat = y[idx] == KELAS.index("Sehat")
+    awal = set(Path(__file__).with_name("uji_awal.txt").read_text(encoding="utf8").splitlines())
+    lama = np.array([im["path"] in awal for im in foto])
+    assert lama.sum() == len(awal) == 970
+    uji_lama = np.unique(grup[lama])
+    assert np.array_equal(np.isin(grup, uji_lama), lama), "Grup lama terpisah"
+    _, uji_baru = train_test_split(u[sehat], test_size=0.2, random_state=SEED)
+    test_id = np.r_[uji_lama, uji_baru]
+    train_id = np.setdiff1d(u, test_id)
     train=np.where(np.isin(grup,train_id))[0]
     test=np.where(np.isin(grup,test_id))[0]
     assert not set(grup[train]) & set(grup[test])
@@ -95,12 +108,12 @@ def main():
               kelasLatih=np.bincount(y[train]).tolist(),kelasUji=np.bincount(y[test]).tolist(),
               fitur=NAMA,contoh=contoh)
     (HASIL/"audit.json").write_text(json.dumps(info,indent=2),encoding="utf8")
-    grafik=["# Distribusi gambar", "", "|Kelas|Awal|Unik|Latih|Uji|","|---|---:|---:|---:|---:|"]
+    grafik=["# Distribusi gambar", "", "|Kelas|Terpilih|Unik|Latih|Uji|","|---|---:|---:|---:|---:|"]
     for j,n in enumerate(KELAS):
         grafik.append(f"|{n}|{mentah[j]}|{unik[j]}|{info['kelasLatih'][j]}|{info['kelasUji'][j]}|")
-    grafik+=["",f"Total {sum(mentah)} berkas awal, {sum(unik)} unik, {len(u)} kelompok visual.",
+    grafik+=["",f"Total {sum(mentah)} berkas setelah seleksi latar, {sum(unik)} unik, {len(u)} kelompok visual.",
              "", "Grafik jumlah gambar unik setelah deduplikasi.", "", "```mermaid", "xychart-beta",
-             '    x-axis ["Bacterial Blight", "Blast", "Brown Spot", "Tungro"]',
+             '    x-axis ["Bacterial Blight", "Blast", "Brown Spot", "Tungro", "Sehat"]',
              '    y-axis "Gambar unik" 0 --> '+str(max(unik)+100),'    bar '+str(unik),'```']
     (HASIL/"distribusi.md").write_text(chr(10).join(grafik)+chr(10),encoding="utf8")
     print("Fitur:",X.shape,"| Hasil ada di hasil/ dan docs/contoh/")

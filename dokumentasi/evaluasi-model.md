@@ -1,3 +1,5 @@
+> Arsip versi empat kelas. Lihat [hasil terbaru dengan kelas Sehat](lima-kelas.md).
+
 # Evaluasi Model Klasifikasi Penyakit Daun Padi
 
 ## 1. Tujuan

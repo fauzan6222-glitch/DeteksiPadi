@@ -13,7 +13,7 @@ def prediksi(m, f):
     skor=np.log(m["prior"])-.5*(np.log(2*np.pi*np.asarray(m["var"]))+(z-m["mu"])**2/m["var"]).sum(axis=1)
     jarak=np.linalg.norm(np.asarray(m["x"])-z,axis=1)
     ix=np.argsort(jarak,kind="stable")[:m["info"]["k"]]
-    suara=np.bincount(np.asarray(m["y"])[ix],minlength=4)
+    suara=np.bincount(np.asarray(m["y"])[ix],minlength=len(m["info"]["kelas"]))
     return int(skor.argmax()),int(suara.argmax())
 
 if __name__=="__main__":
@@ -23,4 +23,4 @@ if __name__=="__main__":
     nb,knn=prediksi(m,ekstrak(ap.parse_args().foto))
     print("Gaussian Naive Bayes:",m["info"]["kelas"][nb])
     print("KNN:",m["info"]["kelas"][knn])
-    print("Pilihan model terbatas pada empat penyakit tanpa kelas sehat.")
+    print("Prediksi Sehat tidak menjamin tanaman bebas penyakit.")

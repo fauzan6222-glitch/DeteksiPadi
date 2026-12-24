@@ -3,35 +3,40 @@
     "Bacterial Blight",
     "Blast",
     "Brown Spot",
-    "Tungro"
+    "Tungro",
+    "Sehat"
   ],
   "seed": 42,
   "asal": [
     1584,
     1440,
     1600,
-    1308
+    1308,
+    655
   ],
   "unik": [
     1326,
     960,
     1200,
-    1308
+    1308,
+    655
   ],
-  "grup": 333,
-  "latih": 3824,
-  "uji": 970,
+  "grup": 971,
+  "latih": 4346,
+  "uji": 1103,
   "kelasLatih": [
     1038,
     768,
     966,
-    1052
+    1052,
+    522
   ],
   "kelasUji": [
     288,
     192,
     234,
-    256
+    256,
+    133
   ],
   "fitur": [
     "R_mean",
@@ -68,6 +73,7 @@
     "BACTERAILBLIGHT3_007.jpg",
     "BLAST9_082.jpg",
     "BROWNSPOT1_007.jpg",
-    "TUNGRO1_004.jpg"
+    "TUNGRO1_004.jpg",
+    "sehat-0002.jpg"
   ]
 }

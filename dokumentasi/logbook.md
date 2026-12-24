@@ -11,5 +11,8 @@ Ringkasan retrospektif berdasarkan Pull Request yang telah digabungkan. Tanggal 
 | 24 Des 2026 | [#11](https://github.com/fauzan6222-glitch/DeteksiPadi/pull/11) | Pemeriksaan berkas sebelum pengujian dan dokumentasi |
 | 24 Des 2026 | [#12](https://github.com/fauzan6222-glitch/DeteksiPadi/pull/12) | Bukti pengujian dan penggantian contoh Blast |
 | 24 Des 2026 | [#13](https://github.com/fauzan6222-glitch/DeteksiPadi/pull/13) | Kelas Sehat, pelatihan ulang, panduan dan evaluasi lima kelas |
+| 24 Des 2026 | [#14](https://github.com/fauzan6222-glitch/DeteksiPadi/pull/14) | Panduan penilaian, perhitungan satu foto dan riwayat perubahan |
+| 24 Des 2026 | [#15](https://github.com/fauzan6222-glitch/DeteksiPadi/pull/15) | Grafik, pengujian lima kelas dan panduan publikasi |
+| 24 Des 2026 | [GitHub Pages](https://fauzan6222-glitch.github.io/DeteksiPadi/) | Verifikasi berkas publik dan [galeri antarmuka](galeri/README.md) |
 
-Ketujuh PR diajukan melalui akun yang sama. Riwayat ini tidak membuktikan siapa yang melakukan setiap bagian di luar GitHub. Lihat [pembagian peran](team.md) dan [deklarasi penggunaan AI](../README.md#transparansi-penggunaan-ai).
+Tujuh PR pertama diajukan melalui akun yang sama. Riwayat ini tidak membuktikan siapa yang melakukan setiap bagian di luar GitHub. Lihat [pembagian peran](team.md).

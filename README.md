@@ -4,16 +4,26 @@
 
 **Tugas Besar Kecerdasan Buatan** · Teknik Komputer · Fakultas Teknik Elektro · Universitas Telkom · 2026–2027
 
+[![Buka Website DeteksiPadi](https://img.shields.io/badge/Buka%20Website-DeteksiPadi-12684b?style=for-the-badge)](https://fauzan6222-glitch.github.io/DeteksiPadi/)
+
+[**Coba klasifikasi**](https://fauzan6222-glitch.github.io/DeteksiPadi/#analisis) · [Evaluasi model](https://fauzan6222-glitch.github.io/DeteksiPadi/#evaluasi) · [Metode](https://fauzan6222-glitch.github.io/DeteksiPadi/#metode) · [Galeri tampilan](dokumentasi/galeri/README.md)
+
 ![Python 3.12](https://img.shields.io/badge/Python-3.12-245980) ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.8.0-E7A346) ![5 kelas](https://img.shields.io/badge/Kelas-5-14644A) ![5.449 foto unik](https://img.shields.io/badge/Foto_unik-5.449-14644A) ![29 fitur](https://img.shields.io/badge/Fitur-29-14644A)
 
 **Seberapa baik dua model mengenali penyakit dari warna dan tekstur daun?** Pada 1.103 foto uji yang sama, KNN mengenali **950 foto (86,13%)** dan Gaussian Naive Bayes mengenali **685 foto (62,10%)**. Keduanya keliru menyebut 24 foto berpenyakit sebagai sehat. Kesepakatan dua model belum cukup untuk memastikan kondisi tanaman.
 
 | Tujuan | Akses cepat |
 |---|---|
-| Mencoba aplikasi | [Demo lokal](#demo-lokal) · [Panduan pengguna](dokumentasi/panduan-pengguna.md) · [Publikasi GitHub Pages](dokumentasi/publikasi.md) |
+| Mencoba aplikasi | [Demo online](https://fauzan6222-glitch.github.io/DeteksiPadi/) · [Demo lokal](#demo-lokal) · [Panduan pengguna](dokumentasi/panduan-pengguna.md) · [Publikasi GitHub Pages](dokumentasi/publikasi.md) |
 | Menelusuri satu prediksi | [Simulasi lengkap](dokumentasi/simulasi.md) · [Ekstraksi fitur](src/fitur.py) · [Pelatihan Python](src/latih.py) |
 | Memeriksa eksperimen | [Hasil dan matriks](#evaluasi-lima-kelas) · [Arsitektur dan tujuh grafik](dokumentasi/arsitektur.md) · [25 skenario pengujian](dokumentasi/pengujian-lima-kelas.md) |
 | Meninjau sumber | [Data dan lisensi](data/README.md) · [Referensi ilmiah](dokumentasi/referensi-ilmiah.md) · [Riwayat pengerjaan](dokumentasi/logbook.md) · [Tim](dokumentasi/team.md) |
+
+## Coba dalam satu menit
+
+1. Buka [DeteksiPadi](https://fauzan6222-glitch.github.io/DeteksiPadi/) tanpa login atau instalasi. Pilih **Sehat** lalu **Lihat perhitungan** untuk membandingkan skor log dan 11 suara KNN.
+2. Klik **Mulai ulang**, pilih **Blast**, lalu buka [Evaluasi model](https://fauzan6222-glitch.github.io/DeteksiPadi/#evaluasi). KNN benar pada contoh tersebut, tetapi hanya mengenali 108 dari 192 foto Blast pada data uji.
+3. Telusuri [simulasi satu foto](dokumentasi/simulasi.md) atau [prediksi seluruh data uji](hasil/prediksi.csv) untuk memeriksa hasilnya.
 
 ## Demo lokal
 
@@ -112,6 +122,16 @@ Contoh untuk kelas Sehat pada KNN. Presisi = 130 / (130 + 24) = 84,42%. Recall =
 
 **Batas penggunaan.** Data sehat dan penyakit berasal dari dua sumber berbeda. Kamera, pencahayaan dan latar dapat memengaruhi keputusan. Model tetap memilih salah satu dari lima kelas saat menerima objek lain. Uji lanjutan perlu memakai foto berlabel dari lokasi dan perangkat yang sama untuk seluruh kelas, dengan tanaman uji yang tidak digunakan saat pelatihan.
 
+## Peta kode sumber
+
+| Tahap | Berkas dan fungsinya |
+|---|---|
+| Persiapan | [download_dataset.py](src/download_dataset.py) mengunduh dan memeriksa sumber. [check_dataset.py](src/check_dataset.py) membersihkan data, mengelompokkan foto dan membagi data. |
+| Representasi | [fitur.py](src/fitur.py) menghasilkan 29 fitur. [klasifikasi.js](docs/klasifikasi.js) menjalankan perhitungan di browser. |
+| Eksperimen | [latih.py](src/latih.py) memilih K, mengevaluasi dan mengekspor parameter. [prediksi.py](src/prediksi.py) memprediksi satu foto di Python. |
+| Pemeriksaan | [uji.py](src/uji.py) memeriksa integritas dan prediksi. [uji_web.py](src/uji_web.py) menguji antarmuka. [visualisasi.py](src/visualisasi.py) menghasilkan tujuh grafik. |
+| Demo | [jalankan.py](jalankan.py) melayani folder [docs](docs/) secara lokal. [app.js](docs/app.js) mengatur unggahan, hasil dan ekspor JSON. |
+
 ## Memeriksa program Python
 
 Setelah memasang dependensi dengan tiga perintah pertama di bawah, jalankan `python -m src.uji` dari lingkungan virtual untuk memeriksa model yang sudah disertakan tanpa mengunduh data mentah. [Kode pengujian](src/uji.py) memeriksa jumlah data, pemisahan kelompok, matriks kebingungan, serta hasil lima contoh. [Versi lingkungan eksperimen](hasil/versi.txt).
@@ -153,7 +173,3 @@ python -m src.visualisasi
 - [Panduan kontribusi](CONTRIBUTING.md)
 - [Evaluasi awal empat kelas](dokumentasi/evaluasi-model.md)
 - [Pengujian website empat kelas](dokumentasi/pengujian-website.md)
-
-## Transparansi penggunaan AI
-
-ChatGPT dan Codex digunakan untuk merancang alur, menulis dan memperbaiki kode, mengolah data, melatih dan menguji model, menafsirkan metrik, menulis dokumentasi serta membuat sebagian commit dan Pull Request. [Riwayat pengerjaan](dokumentasi/logbook.md) membedakan bukti perubahan dari pembagian peran. Versi empat kelas disimpan sebagai arsip. Gunakan hasil lima kelas untuk membahas versi sekarang.

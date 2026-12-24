@@ -1,29 +1,36 @@
-# DeteksiPadi · Klasifikasi penyakit daun padi dengan Naive Bayes dan KNN
+![DeteksiPadi — Klasifikasi kondisi daun padi dari foto](dokumentasi/sampul.svg)
 
-**Tugas Besar Kecerdasan Buatan · Pengenalan Pola · Teknik Komputer, Universitas Telkom · 2026–2027**
+# DeteksiPadi · Gaussian Naive Bayes dan KNN
 
-[Demo lokal](#demo-lokal) · [Simulasi satu foto](dokumentasi/simulasi.md) · [Evaluasi](#evaluasi-lima-kelas) · [Data dan lisensi](data/README.md) · [Riwayat pengerjaan](dokumentasi/logbook.md) · [Tim](dokumentasi/team.md)
+**Tugas Besar Kecerdasan Buatan** · Teknik Komputer · Fakultas Teknik Elektro · Universitas Telkom · 2026–2027
 
-Apakah ciri warna dan tekstur dapat membedakan daun yang tampak sehat dari empat penyakit padi? DeteksiPadi mengubah satu foto menjadi 29 angka dan membandingkan dua cara mengambil keputusan. Gaussian Naive Bayes memilih kelas dengan skor log terbesar. KNN melihat kelas yang paling sering muncul di antara tetangga terdekat.
+![Python 3.12](https://img.shields.io/badge/Python-3.12-245980) ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.8.0-E7A346) ![5 kelas](https://img.shields.io/badge/Kelas-5-14644A) ![5.449 foto unik](https://img.shields.io/badge/Foto_unik-5.449-14644A) ![29 fitur](https://img.shields.io/badge/Fitur-29-14644A)
 
-**Temuan utama.** KNN mengklasifikasikan 950 dari 1.103 foto uji dengan benar (86,13%). Gaussian Naive Bayes benar pada 685 foto (62,10%). Pada 24 foto berpenyakit, keduanya keliru memilih Sehat. Hasil ini menunjukkan mengapa kesepakatan dua model belum cukup untuk memastikan kondisi tanaman.
+**Seberapa baik dua model mengenali penyakit dari warna dan tekstur daun?** Pada 1.103 foto uji yang sama, KNN mengenali **950 foto (86,13%)** dan Gaussian Naive Bayes mengenali **685 foto (62,10%)**. Keduanya keliru menyebut 24 foto berpenyakit sebagai sehat. Kesepakatan dua model belum cukup untuk memastikan kondisi tanaman.
 
-![Hasil pada foto uji sehat-0002.jpg di Chromium. Kedua model memilih Sehat.](dokumentasi/demo-sehat.jpg)
+| Tujuan | Akses cepat |
+|---|---|
+| Mencoba aplikasi | [Demo lokal](#demo-lokal) · [Panduan pengguna](dokumentasi/panduan-pengguna.md) · [Publikasi GitHub Pages](dokumentasi/publikasi.md) |
+| Menelusuri satu prediksi | [Simulasi lengkap](dokumentasi/simulasi.md) · [Ekstraksi fitur](src/fitur.py) · [Pelatihan Python](src/latih.py) |
+| Memeriksa eksperimen | [Hasil dan matriks](#evaluasi-lima-kelas) · [Arsitektur dan tujuh grafik](dokumentasi/arsitektur.md) · [25 skenario pengujian](dokumentasi/pengujian-lima-kelas.md) |
+| Meninjau sumber | [Data dan lisensi](data/README.md) · [Referensi ilmiah](dokumentasi/referensi-ilmiah.md) · [Riwayat pengerjaan](dokumentasi/logbook.md) · [Tim](dokumentasi/team.md) |
 
 ## Demo lokal
 
-Buka salinan repositori pada folder yang memuat `jalankan.py`. Gunakan Python 3.12. Model sudah tersedia. Demo hanya memakai pustaka standar Python untuk menjalankan server lokal.
+Dari folder yang memuat [jalankan.py](jalankan.py), jalankan salah satu perintah berikut. Model sudah disertakan. Demo memakai pustaka standar Python untuk melayani halaman dan tidak membutuhkan unduhan dataset.
 
-| Sistem | Perintah dari folder proyek |
+| Sistem | Perintah |
 |---|---|
 | Windows | `py -3.12 jalankan.py` |
 | Linux atau macOS | `python3 jalankan.py` |
 
-1. Buka [halaman klasifikasi](http://127.0.0.1:8000/#analisis). Pilih **Sehat** lalu **Lihat perhitungan**. Contoh ini menghasilkan 11 suara Sehat dari 11 tetangga. [Telusuri hitungannya](dokumentasi/simulasi.md).
-2. Pilih **Unduh hasil** untuk memeriksa 29 fitur, skor log dan suara dalam JSON. Klik **Mulai ulang**, lalu coba **Blast** atau unggah JPG, PNG atau WebP hingga 10 MB.
-3. Buka **Evaluasi model** untuk melihat dua matriks kebingungan dan pemilihan K. Buka **Metode** untuk meninjau pembagian data dan ciri visual tiap kondisi. Tekan Ctrl+C di terminal untuk menghentikan server.
+1. Buka [halaman klasifikasi](http://127.0.0.1:8000/#analisis) di komputer yang menjalankan server. Pilih **Sehat → Lihat perhitungan**. Hasilnya 11 suara Sehat dari 11 tetangga. [Telusuri angka per fitur](dokumentasi/simulasi.md).
+2. Pilih **Unduh hasil** untuk memeriksa fitur, skor log dan suara dalam JSON. Klik **Mulai ulang** untuk mencoba foto lain atau unggah JPG, PNG atau WebP hingga 10 MB.
+3. Buka **Evaluasi model** untuk melihat kedua matriks dan pemilihan K. Buka **Metode** untuk meninjau distribusi data dan ciri visual. Tekan Ctrl+C di terminal untuk menghentikan server.
 
-Foto unggahan diproses di browser. Python digunakan untuk mengolah data, melatih, mengevaluasi dan mengekspor model. JavaScript menggunakan parameter yang sama untuk prediksi tanpa mengirim foto ke server.
+![Tampilan hasil prediksi contoh sehat pada Chromium](dokumentasi/demo-sehat.jpg)
+
+*Contoh foto uji sehat-0002.jpg. Foto diproses di browser. Aplikasi tidak memverifikasi bahwa objek yang diunggah adalah daun padi.*
 
 ## Dari foto ke keputusan
 
@@ -66,7 +73,11 @@ K = 11 unggul sekitar 0,16 poin persentase atas K = 7 sebelum pembulatan. Selisi
 | Gaussian Naive Bayes | 685 | 62,10% | 60,23% | 63,79% | 59,59% |
 | KNN (K = 11) | 950 | **86,13%** | **84,50%** | **85,73%** | **84,92%** |
 
+![Kinerja dua model pada data uji](dokumentasi/visualisasi/performa.png)
+
 **Kesalahan yang perlu diperhatikan.** KNN mengenali 130 dari 133 foto sehat, tetapi juga menyebut 24 dari 970 foto berpenyakit sebagai sehat. Untuk Blast, KNN mengenali 108 dari 192 foto (56,25%). Sebanyak 36 foto Blast diprediksi sebagai hawar daun bakteri. Analisis per kelas memperlihatkan kesalahan yang mudah terlewat jika hanya melihat akurasi.
+
+![Dua matriks kebingungan pada skala warna yang sama](dokumentasi/visualisasi/matriks.png)
 
 <details>
 <summary>Buka kedua matriks kebingungan dan contoh perhitungan metrik</summary>
@@ -120,6 +131,19 @@ Unduhan dua sumber memerlukan sekitar 857 MB. Proses ini menulis ulang
 hasil evaluasi, parameter model, dan foto contoh. Gunakan branch kerja.
 Baca [sumber dan lisensi](data/README.md) serta
 [evaluasi lima kelas](dokumentasi/lima-kelas.md).
+
+## Mengulang pengujian dan membuat grafik
+
+Setelah memasang dependensi utama, aktifkan lingkungan virtual. Di CMD Windows gunakan `.venv\Scripts\activate.bat`.
+
+```sh
+python -m pip install -r requirements-demo.txt
+python -m playwright install chromium
+python -m src.uji_web
+python -m src.visualisasi
+```
+
+[Uji browser](src/uji_web.py) menggunakan server sementara pada jalur /DeteksiPadi/. [Pembuatan grafik](src/visualisasi.py) memakai berkas hasil yang sudah tersedia. [Lihat semua grafik dan metodologi](dokumentasi/arsitektur.md).
 
 ## Dokumentasi kelompok
 

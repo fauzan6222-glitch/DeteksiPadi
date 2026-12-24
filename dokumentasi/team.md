@@ -1,43 +1,11 @@
 # Tim DeteksiPadi
 
-## Anggota Kelompok
+Pembagian tanggung jawab mengikuti rencana kelompok. Tautan menunjukkan ruang lingkup teknis setiap peran.
 
-| Nama | Nim | Role |
+| Anggota | Tanggung jawab | Bagian yang dapat dijelaskan dalam video |
 |---|---|---|
-| Farid | @username | Data Processing |
-| Fauzan | 101032430024 | Machine Learning |
-| Khairy | @username | Web Development |
+| Farid Khaliq Ahmad | Persiapan data dan ekstraksi fitur | [Duplikasi dan kelompok visual](../src/check_dataset.py), [29 fitur](../src/fitur.py) |
+| Muhammad Fauzan Firmansyah | Pelatihan dan evaluasi | [Validasi nilai K](../src/latih.py), [simulasi](simulasi.md) |
+| M Khairy Dzzaky Sudrajat | Website dan integrasi model | [Klasifikasi browser](../docs/klasifikasi.js), [antarmuka](../docs/app.js) |
 
-## Pembagian Tugas
-
-### Data Processing
-
-- Dataset acquisition
-- Dataset validation
-- Duplicate detection
-- Image preprocessing
-- Feature extraction
-
-### Machine Learning
-
-- Dataset splitting
-- Feature standardization
-- Gaussian Naive Bayes
-- K-Nearest Neighbors
-- Model evaluation
-- Model export
-
-### Web Development
-
-- Website design
-- Frontend development
-- Image upload
-- Machine learning integration
-- Website deployment
-
-## Shared Responsibilities
-
-- Code review
-- System testing
-- Final report
-- Presentation video
+Pengujian, peninjauan, laporan dan video merupakan tanggung jawab bersama. [Riwayat proyek](logbook.md) menunjukkan perubahan yang masuk ke repositori. Pembagian peran ini tidak mengukur jumlah pekerjaan individu.

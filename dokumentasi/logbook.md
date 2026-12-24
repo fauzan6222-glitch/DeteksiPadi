@@ -1,17 +1,15 @@
-# Log pengembangan
+# Riwayat pengembangan DeteksiPadi
 
-Untuk konfigurasi yang dilakukan sebelumnya, tulis tanggal sebenarnya dan tandai sebagai catatan retrospektif. Tautkan bukti yang ada. Jangan membuat riwayat mundur.
+Ringkasan retrospektif berdasarkan Pull Request yang telah digabungkan. Tanggal menggunakan WIB. Tautan membuka perubahan dan diskusi masing-masing tahap.
 
-## Konfigurasi awal
-- Tanggal dan akun [isi]
-- Sistem dan versi Python [isi]
-- Status pemeriksaan requirements.txt dan test_environment.py [isi]
-- Masalah dan solusi [isi]
-- Bukti [tautan jika tersedia]
+| Tanggal | Bukti | Hasil |
+|---|---|---|
+| 23 Des 2026 | [#4](https://github.com/fauzan6222-glitch/DeteksiPadi/pull/4) | Rencana kerja, dokumentasi awal, dan pembagian peran |
+| 23 Des 2026 | [#6](https://github.com/fauzan6222-glitch/DeteksiPadi/pull/6) | Audit gambar, kelompok visual dan ekstraksi fitur |
+| 23 Des 2026 | [#8](https://github.com/fauzan6222-glitch/DeteksiPadi/pull/8) | Pelatihan dua model, validasi dan ekspor |
+| 24 Des 2026 | [#10](https://github.com/fauzan6222-glitch/DeteksiPadi/pull/10) | Website klasifikasi dan evaluasi |
+| 24 Des 2026 | [#11](https://github.com/fauzan6222-glitch/DeteksiPadi/pull/11) | Pemeriksaan berkas sebelum pengujian dan dokumentasi |
+| 24 Des 2026 | [#12](https://github.com/fauzan6222-glitch/DeteksiPadi/pull/12) | Bukti pengujian dan penggantian contoh Blast |
+| 24 Des 2026 | [#13](https://github.com/fauzan6222-glitch/DeteksiPadi/pull/13) | Kelas Sehat, pelatihan ulang, panduan dan evaluasi lima kelas |
 
-## Catatan tahap lanjutan
-Setiap anggota menuliskan hasil aktual pada PR masing-masing. Saat pengumpulan, lengkapi tabel ringkasan di bawah.
-
-| Tanggal | Pelaksana | Pekerjaan, hasil dan kendala | Issue | Commit dan PR |
-|---|---|---|---|---|
-| [isi] | [isi] | [isi] | [isi] | [isi] |
+Ketujuh PR diajukan melalui akun yang sama. Riwayat ini tidak membuktikan siapa yang melakukan setiap bagian di luar GitHub. Lihat [pembagian peran](team.md) dan [deklarasi penggunaan AI](../README.md#transparansi-penggunaan-ai).

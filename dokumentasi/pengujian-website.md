@@ -1,3 +1,5 @@
+> Arsip versi empat kelas. Lihat [hasil terbaru dengan kelas Sehat](lima-kelas.md).
+
 # Pengujian Website DeteksiPadi
 
 ## 1. Tujuan

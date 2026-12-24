@@ -1,61 +1,46 @@
-## Development Workflow
+# DeteksiPadi
 
-Pengembangan DeteksiPadi menggunakan GitHub
-sebagai version control dan media kolaborasi.
+Website untuk membandingkan Gaussian Naive Bayes dan KNN pada foto daun padi.
+Lima kelas yang didukung adalah Hawar Daun Bakteri, Blas, Bercak Cokelat,
+Tungro, dan Sehat. Foto diproses di browser. Input di luar lima kelas
+tetap dapat memperoleh label. Hasil tidak memastikan kondisi tanaman.
 
-Setiap fitur dikembangkan melalui branch
-terpisah dan dilakukan code review sebelum
-digabungkan ke branch utama.
+## Menjalankan website
 
-## Project Documentation
+Dari folder proyek, gunakan Python 3.12.
 
-- [Team Responsibilities](dokumentasi/team.md)
-- [Development Roadmap](dokumentasi/roadmap.md)
-- [Development Logbook](dokumentasi/logbook.md)
-- [Contribution Guidelines](CONTRIBUTING.md)
+```cmd
+py -3.12 jalankan.py
+```
 
-## Dataset
+Buka http://127.0.0.1:8000/ dan coba lima foto di galeri.
+Model tersedia dalam repositori sehingga tidak perlu dilatih ulang
+untuk membuka website. Perbarui halaman dengan Ctrl+F5 setelah berganti versi.
 
-Rice Leaf Disease Image Samples
+## Mereproduksi pelatihan di Windows
 
-Source: Mendeley Data
-Total Images: 5,932
-Total Classes: 4
-License: CC BY 4.0
+```cmd
+py -3.12 -m venv .venv
+.venv\Scripts\python.exe -m pip install -r requirements.txt
+.venv\Scripts\python.exe -m src.download_dataset
+.venv\Scripts\python.exe -m src.check_dataset
+.venv\Scripts\python.exe -m src.latih
+.venv\Scripts\python.exe -m src.uji
+```
 
-Disease Classes:
+Unduhan dua sumber memerlukan sekitar 857 MB. Proses ini menulis ulang
+hasil evaluasi, parameter model, dan foto contoh. Gunakan branch kerja.
+Baca [sumber dan lisensi](data/README.md) serta
+[evaluasi lima kelas](dokumentasi/lima-kelas.md).
 
-- Bacterial Blight
-- Blast
-- Brown Spot
-- Tungro
+## Dokumentasi kelompok
 
-Dataset Reference:
-https://doi.org/10.17632/fwcj7stb8r.2
+- [Pembagian tugas](dokumentasi/team.md)
+- [Rencana pengembangan](dokumentasi/roadmap.md)
+- [Catatan pengerjaan](dokumentasi/logbook.md)
+- [Panduan kontribusi](CONTRIBUTING.md)
+- [Evaluasi awal empat kelas](dokumentasi/evaluasi-model.md)
+- [Pengujian website empat kelas](dokumentasi/pengujian-website.md)
 
-## Development Progress
-
-- [x] Repository initialization
-- [x] Environment setup
-- [x] Dependencies installation
-- [x] Environment testing
-- [x] Project planning
-- [ ] Dataset preparation
-- [ ] Image preprocessing
-- [ ] Feature extraction
-- [ ] Machine learning implementation
-- [ ] Model evaluation
-- [ ] Website development
-- [ ] Model integration
-- [ ] System testing
-- [ ] Deployment
-- [ ] Final documentation
-
-## Development Assistance
-
-Pengembangan menggunakan bantuan AI untuk
-penyusunan templat kode dan dokumentasi.
-
-Implementasi, pengujian, verifikasi hasil,
-serta perubahan kelompok didokumentasikan
-melalui GitHub.
+Tim menggunakan GitHub untuk peninjauan dan riwayat perubahan.
+Pengembangan fitur, pengujian, dan penulisan dokumentasi dibantu AI.

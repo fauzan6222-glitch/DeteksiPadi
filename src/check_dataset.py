@@ -84,7 +84,11 @@ def main():
     contoh=[]
     for c in range(len(KELAS)):
         kandidat=test[y[test]==c]
-        i=min(kandidat,key=lambda j:foto[j]["path"])
+        # Pilih contoh Blast dengan bercak yang terlihat jelas dari data uji.
+        if KELAS[c] == "Blast":
+            i = next(j for j in kandidat if foto[j]["path"] == "BLAST9_082.jpg")
+        else:
+            i = min(kandidat, key=lambda j: foto[j]["path"])
         (WEB/"contoh"/f"{c}.jpg").write_bytes(foto[i]["bytes"])
         contoh.append(foto[i]["path"])
     info=dict(kelas=KELAS,seed=SEED,asal=mentah,unik=unik,grup=len(u),latih=len(train),uji=len(test),

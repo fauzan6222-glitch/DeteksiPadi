@@ -9,17 +9,22 @@ function pindah(){
   window.scrollTo(0,0);
 }
 window.addEventListener('hashchange',pindah);pindah();
-el('data').innerHTML=tabel([['Penyakit','Awal','Unik','Latih','Uji'],...kelas.map((n,i)=>[n,...['asal','unik','kelasLatih','kelasUji'].map(k=>angka(info[k][i]))])]);
+el('data').innerHTML=tabel([['Kondisi','Terpilih','Unik','Latih','Uji'],...kelas.map((n,i)=>[n,...['asal','unik','kelasLatih','kelasUji'].map(k=>angka(info[k][i]))])]);
 el('grup').textContent='Untuk mengurangi kebocoran data, gambar yang sangat mirip setelah diputar atau dicerminkan disatukan ke dalam '+info.grup+' kelompok visual. Setiap kelompok masuk ke data latih atau data uji saja. Jumlah kelompok ini tidak menjamin jumlah tanaman yang berbeda.';
 el('ringkas').textContent='Hasil dari '+angka(info.uji)+' gambar uji dengan '+angka(info.latih)+' gambar latih. Baris matriks menunjukkan kelas asli dan kolom menunjukkan prediksi. Akurasi ini berlaku untuk data uji tersebut.';
 for(const [nama,m] of Object.entries(info.hasil)){
-  const kode=['BB','BL','BS','TU'];
-  el('nilai').innerHTML+='<article><h2>'+(nama==='KNN'?'KNN · K = '+info.k:'Gaussian Naive Bayes')+'</h2><div class="score">'+persen(m.akurasi)+'</div><span>'+m.benar+' dari '+info.uji+' foto benar · F1 makro '+persen(m.f1)+'</span><div class="scroll"><table>'+tabel([['Asli / Prediksi',...kode],...m.matriks.map((r,i)=>[kode[i],...r.map((x,j)=>i===j?'<strong>'+x+'</strong>':x)])])+'</table></div><small>BB = Bacterial Blight · BL = Blast · BS = Brown Spot · TU = Tungro</small></article>';
+  const sehat=kelas.indexOf('Sehat');
+  const benar=m.matriks[sehat][sehat];
+  const salah=m.matriks.reduce((total,baris,i)=>total+(i===sehat?0:baris[sehat]),0);
+  const catatan='<p>Daun sehat dikenali: <b>'+benar+' dari '+info.kelasUji[sehat]+'</b>. Foto berpenyakit yang keliru dinilai sehat: <b>'+salah+' dari '+(info.uji-info.kelasUji[sehat])+'</b>.</p>';
+  const kode=['BB','BL','BS','TU','SH'];
+  el('nilai').innerHTML+='<article><h2>'+(nama==='KNN'?'KNN · K = '+info.k:'Gaussian Naive Bayes')+'</h2><div class="score">'+persen(m.akurasi)+'</div><span>'+m.benar+' dari '+info.uji+' foto benar · F1 makro '+persen(m.f1)+'</span><div class="scroll"><table>'+tabel([['Asli / Prediksi',...kode],...m.matriks.map((r,i)=>[kode[i],...r.map((x,j)=>i===j?'<strong>'+x+'</strong>':x)])])+'</table></div><small>BB = Bacterial Blight · BL = Blast · BS = Brown Spot · TU = Tungro · SH = Sehat</small>'+catatan+'</article>';
 }
 document.querySelectorAll('td strong').forEach(a=>a.parentNode.className='right');
 for(const [nm,x] of Object.entries(info.cv)) if(nm.startsWith('KNN')){
   el('grafik').innerHTML+='<div class="bar '+(nm==='KNN '+info.k?'best':'')+'"><span>K = '+nm.split(' ')[1]+'</span><div><i style="width:'+x*100+'%"></i></div><b>'+persen(x)+'</b></div>';
 }
+el('pustaka').innerHTML=kelas.map(rincianKelas).join('');
 let id=0, url='',rekap;
 const drop=el('drop'), file=el('file');
 function reset(){
@@ -48,9 +53,11 @@ async function analisis(sumber,nama,label=null){
     el('catatan').textContent=nama;el('pilih').textContent='Ganti foto';
     el('contoh').hidden=true;el('hasil').hidden=false;
     const asal=label===null?'':'Label asli contoh ini <b>'+label+'</b>. ';
-    const beda=r.nb===r.knn?'Kedua model memilih kelas yang sama.':'Prediksi berbeda. Periksa foto dan bandingkan kedua metode.';
+    const beda=simpulan(kelas[r.nb],kelas[r.knn]);
+    const kondisi=[...new Set([kelas[r.nb],kelas[r.knn]])];
     el('isi').innerHTML='<p>'+asal+beda+'</p><div class="result">Naive Bayes <b>'+kelas[r.nb]+'</b></div><div class="result">KNN (K = '+info.k+') <b>'+kelas[r.knn]+'</b></div><p>'+r.suara[r.knn]+' dari '+info.k+' tetangga memilih '+kelas[r.knn]+'.</p><details><summary>Lihat perhitungan</summary><div class="scroll"><table>'+tabel([['Kelas','Skor log NB','Suara KNN'],...kelas.map((n,i)=>[n,r.skor[i].toFixed(2),r.suara[i]])])+'</table></div><small>Skor log terbesar menentukan hasil Naive Bayes. Jumlah suara terbanyak menentukan hasil KNN. Keduanya tidak menyatakan kepastian diagnosis.</small></details>';
-    rekap={foto:nama,labelAsli:label,GaussianNB:kelas[r.nb],KNN:kelas[r.knn],k:info.k,kelas,suara:r.suara,skorLog:r.skor,fitur:Object.fromEntries(info.fitur.map((n,i)=>[n,fitur[i]]))};
+    el('isi').insertAdjacentHTML('beforeend',kondisi.map(rincianKelas).join(''));
+    rekap={simpulan:beda,foto:nama,labelAsli:label,GaussianNB:kelas[r.nb],KNN:kelas[r.knn],k:info.k,kelas,suara:r.suara,skorLog:r.skor,fitur:Object.fromEntries(info.fitur.map((n,i)=>[n,fitur[i]]))};
     if(innerWidth<=760)el('hasil').scrollIntoView({block:'nearest'});
   }catch(e){if(sesi===id)gagal('Foto tidak dapat dibaca. Coba JPG, PNG atau WebP lain. Untuk contoh lokal, jalankan server Python sesuai panduan.');}
 }
@@ -62,8 +69,8 @@ function unggah(f){
 }
 kelas.forEach((n,i)=>{
   const b=document.createElement('button');b.className='sample';
-  b.innerHTML='<img src="contoh/'+i+'.jpg" alt=""><span>'+n+'</span>';
-  b.onclick=()=>{reset();analisis('contoh/'+i+'.jpg',info.contoh[i],n);};el('galeri').append(b);
+  b.innerHTML='<img src="contoh/'+i+'.jpg?v=5" alt=""><span>'+n+'</span>';
+  b.onclick=()=>{reset();analisis('contoh/'+i+'.jpg?v=5',info.contoh[i],n);};el('galeri').append(b);
 });
 el('pilih').onclick=()=>file.click();file.onchange=()=>unggah(file.files[0]);
 drop.ondragover=e=>{e.preventDefault();drop.classList.add('over');};

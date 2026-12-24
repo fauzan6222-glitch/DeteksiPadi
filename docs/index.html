@@ -1,13 +1,13 @@
 <!doctype html>
 <html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DeteksiPadi · Klasifikasi penyakit daun padi</title>
-<link rel="stylesheet" href="gaya.css"><script defer src="model.js"></script><script defer src="klasifikasi.js"></script><script defer src="app.js"></script></head>
+<link rel="stylesheet" href="gaya.css"><script defer src="model.js?v=5"></script><script defer src="klasifikasi.js"></script><script defer src="kondisi.js"></script><script defer src="app.js?v=5"></script></head>
 <body><header><div class="wrap head"><a class="brand" href="#analisis" aria-label="Beranda DeteksiPadi"><svg viewBox="0 0 40 40" width="37" height="37" fill="none" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#116247"/><path d="M19 33Q18 12 8 9Q25 12 19 33M22 33Q34 25 33 13Q21 17 22 33" fill="#dbf3a3"/><g fill="#f8cb55"><ellipse cx="21" cy="9" rx="2.3" ry="4" transform="rotate(-23 21 9)"/><ellipse cx="26" cy="12" rx="2" ry="4" transform="rotate(28 26 12)"/></g></svg>Deteksi<span>Padi</span></a>
 <nav><a href="#analisis">Klasifikasi</a><a href="#evaluasi">Evaluasi model</a><a href="#metode">Metode</a></nav></div></header>
 <main class="wrap">
 <section id="analisis">
-<div class="hero"><div class="tag">ANALISIS CITRA DAUN</div><h1>Kenali penyakit daun padi</h1>
-<p>Bandingkan prediksi Naive Bayes dan KNN dari satu foto daun padi.</p></div>
+<div class="hero"><div class="tag">ANALISIS CITRA DAUN</div><h1>Periksa kondisi daun padi</h1>
+<p>Bandingkan prediksi Sehat dan empat penyakit dari satu foto daun padi.</p></div>
 <div class="layout">
 <article>
 <h2>Foto daun</h2>
@@ -23,14 +23,16 @@
 <div id="hasil" hidden aria-live="polite"><h2>Hasil klasifikasi</h2><div id="isi"></div>
 <div class="aksi"><button class="secondary" id="ulang">Mulai ulang</button><button class="primary" id="unduh">Unduh hasil</button></div></div>
 </article></div>
-<p class="batas"><span>i</span> Model hanya mengenali empat penyakit. Daun sehat dan objek lain tetap bisa mendapat label penyakit.</p>
+<p class="batas"><span>i</span> Model mengenali empat penyakit dan satu kelas sehat. Foto lain tetap bisa mendapat label. Hasil ini tidak memastikan kondisi tanaman.</p>
 </section>
 <section id="evaluasi" hidden><div class="intro"><div class="tag">PENGUJIAN MODEL</div><h1>Evaluasi model</h1><p id="ringkas"></p></div>
 <div id="nilai" class="layout"></div><article><h2>Pemilihan nilai K</h2><p>Rata-rata F1 makro pada lima lipatan data latih. Nilai tertinggi menentukan K untuk pengujian akhir.</p><div id="grafik"></div></article></section>
 <section id="metode" hidden><div class="intro"><div class="tag">TENTANG DETEKSIPADI</div><h1>Dari foto ke prediksi</h1><p>Model dilatih dengan Python. Browser menjalankan perhitungan dari parameter yang telah disimpan.</p></div>
-<article><h2>Dataset</h2><p>Rice Leaf Disease Image Samples, Prabira Kumar Sethy (2024). Tabel memperlihatkan jumlah gambar sebelum dan sesudah penghapusan salinan identik.</p><div class="scroll"><table id="data"></table></div><p id="grup"></p></article>
+<article class="panduan"><h2>Panduan kondisi daun</h2><div id="pustaka"></div>
+<p>Rujukan gejala dari <a href="https://www.knowledgebank.irri.org/step-by-step-production/growth/pests-and-diseases/diseases">IRRI Rice Knowledge Bank</a>. Gejala dapat saling menyerupai.</p></article>
+<article><h2>Dataset</h2><p>Empat penyakit berasal dari Rice Leaf Disease Image Samples, Prabira Kumar Sethy (2024). Foto sehat berasal dari bagian Healthy milik minhhungg. Perbedaan sumber, cahaya dan latar dapat memengaruhi hasil. Dari 1.882 gambar sehat, 655 lolos penyaringan latar terang. Kolom Terpilih menunjukkan jumlah sebelum penghapusan salinan identik.</p><div class="scroll"><table id="data"></table></div><p id="grup"></p></article>
 <div class="layout"><article><h2>Warna dan tekstur</h2><p>Setiap foto diwakili oleh 29 angka. Program membaca sampel pada kisi 160 × 160, menghitung rata-rata dan simpangan baku delapan karakteristik, lalu membuat histogram warna dengan 13 kategori.</p><p>Nilai setiap fitur distandarkan memakai rata-rata dan simpangan baku dari data latih. Latar belakang ikut terbaca. Gunakan foto yang jelas dengan daun memenuhi bingkai.</p></article>
 <article><h2>Dua cara memilih kelas</h2><p><b>Gaussian Naive Bayes</b> menghitung skor untuk setiap kelas dari peluang awal dan sebaran fitur. Kelas dengan skor log terbesar dipilih.</p><p><b>KNN</b> mencari foto latih terdekat berdasarkan jarak Euclidean. Kelas dengan suara terbanyak menjadi prediksi. Jika seri, program memilih kelas pertama sesuai urutan tabel.</p></article></div></section>
 </main>
-<footer class="wrap">Data dan contoh foto dari <a href="https://doi.org/10.17632/fwcj7stb8r.2" target="_blank" rel="noopener">Sethy (2024)</a> melalui <a href="https://huggingface.co/datasets/Project-AgML/rice_leaf_disease_classification_india" target="_blank" rel="noopener">AgML</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></footer>
+<footer class="wrap">Foto penyakit dari <a href="https://doi.org/10.17632/fwcj7stb8r.2" target="_blank" rel="noopener">Sethy (2024)</a> melalui <a href="https://huggingface.co/datasets/Project-AgML/rice_leaf_disease_classification_india" target="_blank" rel="noopener">AgML</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Foto sehat dari <a href="https://huggingface.co/datasets/minhhungg/rice-disease-dataset">minhhungg</a> · <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a></footer>
 </body></html>

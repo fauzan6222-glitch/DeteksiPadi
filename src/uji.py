@@ -51,11 +51,20 @@ a,b=[{r["grup"] for r in semua if r["bagian"]==bag} for bag in ("latih","uji")]
 assert not a&b
 assert len(m["x"])==len(m["y"])==info["latih"]
 assert len(out)==info["uji"]
+assert info["kelas"][-1] == "Sehat" and len(info["kelas"]) == 5
+assert all(info["kelasLatih"]) and all(info["kelasUji"])
+assert len(info["contoh"]) == len(info["kelas"])
+for nama, metrik in info["hasil"].items():
+    for i, kelas in enumerate(info["kelas"]):
+        baris = [r for r in out if r["aktual"] == kelas]
+        assert len(baris) == info["kelasUji"][i]
+        assert [sum(r[nama] == k for r in baris) for k in info["kelas"]] == metrik["matriks"][i]
 for algo in ["GaussianNB","KNN"]:
     assert sum(r['aktual']==r[algo] for r in out)==info["hasil"][algo]["benar"]
 for i,nama in enumerate(info['contoh']):
     foto=base/"docs"/"contoh"/f"{i}.jpg"
     label=next(r for r in out if r["file"]==nama)
+    assert label["aktual"] == info["kelas"][i]
     nb,knn=prediksi(m,ekstrak(foto))
     assert (info["kelas"][nb],info["kelas"][knn])==(label["GaussianNB"],label["KNN"])
     print(nama,info["kelas"][nb],info["kelas"][knn])

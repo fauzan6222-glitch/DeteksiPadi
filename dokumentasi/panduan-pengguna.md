@@ -1,5 +1,7 @@
 # Mencoba DeteksiPadi
 
+[**Buka aplikasi**](https://fauzan6222-glitch.github.io/DeteksiPadi/) · [Galeri](galeri/README.md)
+
 ## Pemeriksaan singkat
 
 1. Buka halaman **Klasifikasi**. Pilih foto contoh **Sehat**. Kedua model memilih Sehat. Buka **Lihat perhitungan** untuk melihat 11 suara dan lima skor log.

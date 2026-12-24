@@ -40,23 +40,23 @@ http://127.0.0.1:8000
 | ID | Skenario | Hasil yang Diharapkan | Status |
 |---|---|---|---|
 | U01 | Membuka website | Halaman utama tampil | Lulus |
-| U02 | Menekan tombol pilih foto | Pemilih berkas terbuka | Perlu konfirmasi |
+| U02 | Menekan tombol pilih foto | Pemilih berkas terbuka | Lulus |
 | U03 | Mengunggah JPG | Gambar berhasil diproses | Lulus |
-| U04 | Mengunggah PNG | Gambar berhasil diproses | Belum diuji |
-| U05 | Mengunggah WebP | Gambar berhasil diproses | Belum diuji |
+| U04 | Mengunggah PNG | Gambar berhasil diproses | Lulus |
+| U05 | Mengunggah WebP | Gambar berhasil diproses | Lulus |
 | U06 | Memilih gambar contoh | Hasil klasifikasi muncul | Lulus |
 | U07 | Menampilkan Naive Bayes | Prediksi ditampilkan | Lulus |
 | U08 | Menampilkan KNN | Prediksi ditampilkan | Lulus |
 | U09 | Membuka detail perhitungan | Skor dan suara tampil | Lulus |
-| U10 | Mengunduh hasil | Berkas JSON tersedia | Belum diuji |
-| U11 | Menekan mulai ulang | Halaman kembali ke kondisi awal | Belum diuji |
+| U10 | Mengunduh hasil | Berkas JSON tersedia | Lulus |
+| U11 | Menekan mulai ulang | Halaman kembali ke kondisi awal | Lulus |
 | U12 | Membuka evaluasi model | Metrik evaluasi tampil | Lulus |
 | U13 | Membuka metode | Penjelasan metode tampil | Lulus |
-| U14 | Mengunggah berkas selain gambar | Berkas ditolak | Belum diuji |
-| U15 | Mengunggah gambar lebih dari 10 MB | Gambar ditolak | Belum diuji |
-| U16 | Mengunggah gambar seragam | Pesan kesalahan tampil | Belum diuji |
-| U17 | Menggunakan drag and drop | Gambar berhasil diproses | Belum diuji |
-| U18 | Membuka melalui layar kecil | Tampilan dapat digunakan | Belum diuji |
+| U14 | Mengunggah berkas selain gambar | Berkas ditolak | Lulus |
+| U15 | Mengunggah gambar lebih dari 10 MB | Gambar ditolak | Lulus |
+| U16 | Mengunggah gambar seragam | Pesan kesalahan tampil | Lulus |
+| U17 | Menggunakan drag and drop | Gambar berhasil diproses | Lulus |
+| U18 | Membuka melalui layar kecil | Tampilan dapat digunakan | Lulus |
 
 ## 5. Pengujian Konsistensi Prediksi
 
@@ -65,9 +65,9 @@ http://127.0.0.1:8000
 | 0.jpg | Bacterial Blight | Bacterial Blight | Belum diuji |
 | 1.jpg | Blast | Brown Spot | Sesuai |
 | 2.jpg | Brown Spot | Brown Spot | Sesuai |
-| 3.jpg | Tungro | Tungro | Belum diuji |
+| 3.jpg | Tungro | Tungro | Sesuai |
 
-Hasil pengujian browser pada gambar Blast dan Brown Spot
+Hasil pengujian browser pada gambar Blast, Tungro, dan Brown Spot
 menunjukkan bahwa prediksi kedua algoritma konsisten
 dengan hasil pengujian Python.
 
@@ -93,7 +93,7 @@ sembilan tetangga terdekat berasal dari kelas tersebut.
 Kedua algoritma menghasilkan prediksi yang sesuai
 dengan label gambar.
 
-![Pengujian Brown Spot](bukti-pengujian/01-unggah-brown-spot.webp)
+![Pengujian Brown Spot](bukti-pengujian/01-unggah-brownspot.png)
 
 ### 6.2 Pengujian Blast
 
@@ -118,7 +118,14 @@ tetangga terdekat berasal dari kelas Brown Spot.
 Perbedaan ini memperlihatkan karakteristik pengambilan
 keputusan masing-masing algoritma.
 
-![Pengujian Blast](bukti-pengujian/04-klasifikasi-blast.webp)
+![Pengujian Blast](bukti-pengujian/05-klasifikasi-blast.webp)
+
+### 6.3 Pengujian Tungro
+
+Pada TUNGRO1_004.jpg, kedua model memilih Tungro. Skor log tertinggi
+adalah -20,61 dan kesembilan tetangga KNN memilih Tungro.
+
+![Pengujian Tungro](bukti-pengujian/04-klasifikasi-tungro.png)
 
 ## 7. Pengujian Halaman Evaluasi
 
@@ -161,7 +168,7 @@ Nilai K sebesar 9 dipilih berdasarkan rata-rata
 Macro F1 tertinggi dari kandidat yang diuji
 menggunakan validasi silang lima lipatan.
 
-![Halaman Evaluasi](bukti-pengujian/03-evaluasi-model.webp)
+![Halaman Evaluasi](bukti-pengujian/03-evaluasi-model.png)
 
 ## 8. Pengujian Halaman Metode
 
@@ -177,7 +184,7 @@ Halaman metode berhasil menampilkan informasi berikut:
 - Prinsip kerja Gaussian Naive Bayes.
 - Prinsip kerja K-Nearest Neighbor.
 
-![Halaman Metode](bukti-pengujian/02-halaman-metode.webp)
+![Halaman Metode](bukti-pengujian/02-halaman-metode.png)
 
 ## 9. Kriteria Keberhasilan
 
@@ -207,21 +214,12 @@ Hasil klasifikasi merupakan prediksi komputasional
 yang memerlukan verifikasi lebih lanjut dalam
 penggunaan di lapangan.
 
-## 11. Kesimpulan Sementara
+## 11. Kesimpulan pengujian
 
-Pengujian awal menunjukkan bahwa fungsi utama
-klasifikasi website dapat dijalankan.
+Tim melaporkan 18 dari 18 skenario fungsional lulus (100%).
+Hasil ini mencakup unggahan, validasi berkas, unduhan JSON, navigasi,
+dan tampilan layar kecil. Angka ini mengukur keberhasilan fungsi website.
+Akurasi klasifikasi pada 970 gambar uji adalah 66,80% untuk Gaussian
+Naive Bayes dan 85,77% untuk KNN.
 
-Website berhasil memproses gambar JPG, menampilkan
-prediksi Gaussian Naive Bayes dan KNN, menampilkan
-detail perhitungan, serta menyajikan informasi
-evaluasi dan metode penelitian.
-
-Hasil prediksi pada dua gambar yang diperiksa melalui
-browser sesuai dengan hasil prediksi Python.
-
-Sebanyak 8 dari 18 skenario pengujian fungsional
-telah terverifikasi lulus berdasarkan bukti yang tersedia.
-
-Pengujian tambahan diperlukan untuk memastikan
-seluruh fungsi website berjalan sesuai kebutuhan.
+Perbandingan prediksi di browser untuk Bacterial Blight belum dikonfirmasi.

@@ -58,7 +58,7 @@ http://127.0.0.1:8000
 | U17 | Menggunakan drag and drop | Gambar berhasil diproses | Lulus |
 | U18 | Membuka melalui layar kecil | Tampilan dapat digunakan | Lulus |
 
-## 5. Pengujian Konsistensi Prediksi
+## 5. Pengujian browser sebelum penggantian contoh Blast
 
 | Gambar | GaussianNB Python | KNN Python | Status Browser |
 |---|---|---|---|
@@ -95,7 +95,7 @@ dengan label gambar.
 
 ![Pengujian Brown Spot](bukti-pengujian/01-unggah-brownspot.png)
 
-### 6.2 Pengujian Blast
+### 6.2 Pengujian Blast dengan foto lama
 
 Pengujian dilakukan menggunakan gambar BLAST1_026.jpg.
 
@@ -126,6 +126,18 @@ Pada TUNGRO1_004.jpg, kedua model memilih Tungro. Skor log tertinggi
 adalah -20,61 dan kesembilan tetangga KNN memilih Tungro.
 
 ![Pengujian Tungro](bukti-pengujian/04-klasifikasi-tungro.png)
+
+### 6.4 Contoh Blast baru
+
+Galeri kini menampilkan BLAST9_082.jpg pada posisi 1.jpg karena bercak
+di bagian tengah daun lebih jelas. Foto berasal dari data uji.
+Prediksi Python dan fungsi JavaScript yang dijalankan melalui Node.js
+sama-sama menghasilkan Blast (9 dari 9 suara KNN). Pengujian JavaScript
+menggunakan piksel yang dibaca dengan Pillow. Tampilan baru di browser
+belum diverifikasi langsung.
+
+Foto lama pada bagian 6.2 tetap menjadi contoh kesalahan KNN.
+Penggantian contoh tidak mengubah pembagian data maupun metrik evaluasi.
 
 ## 7. Pengujian Halaman Evaluasi
 

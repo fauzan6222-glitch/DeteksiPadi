@@ -4,6 +4,41 @@ from pathlib import Path
 from .prediksi import model,prediksi
 from .fitur import ekstrak
 base=Path(__file__).resolve().parents[1]
+# Memeriksa ketersediaan berkas sebelum pengujian
+wajib = (
+    "hasil/manifest.csv",
+    "hasil/prediksi.csv",
+    "hasil/evaluasi.json",
+    "docs/model.js",
+)
+
+kurang = [
+    nama for nama in wajib
+    if not (base / nama).is_file()
+]
+
+if kurang:
+    print(
+        "Berkas pengujian belum tersedia:",
+        ", ".join(kurang)
+    )
+
+    awal = (
+        "audit.json",
+        "manifest.csv",
+        "fitur.csv",
+    )
+
+    if any(
+        not (base / "hasil" / nama).is_file()
+        for nama in awal
+    ):
+        print("Selesaikan tahap 02 terlebih dahulu.")
+
+    raise SystemExit(
+        "Jalankan python -m src.latih hingga berhasil, "
+        "lalu python -m src.uji."
+    )
 def tabel(nama):
     with (base/"hasil"/nama).open(encoding="utf8") as f: return list(csv.DictReader(f))
 semua=tabel("manifest.csv")

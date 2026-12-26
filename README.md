@@ -4,9 +4,10 @@
 
 **Tugas Besar Kecerdasan Buatan**<br>
 Kelompok 13 · TK-48-07 · Tahun Akademik 2026/2027<br>
-S1 Teknik Komputer · Fakultas Teknik Elektro · Universitas Telkom
+S1 Teknik Komputer · Fakultas Teknik Elektro · Universitas Telkom<br>
+**Dosen Pengampu:** Dr. Budhi Irawan, S.Si., M.T.
 
-## Tim pengembang
+## Anggota Kelompok
 
 | Nama | NIM | Tanggung Jawab |
 |---|---|---|
@@ -232,7 +233,6 @@ python -m src.visualisasi
 |---|---|
 | Mata Kuliah | Kecerdasan Buatan |
 | Kode Mata Kuliah | ACK3BAA3 |
-| Dosen Pengampu | Dr. Budhi Irawan, S.Si., M.T. |
 | Program Studi | S1 Teknik Komputer |
 | Fakultas | Teknik Elektro |
 | Institusi | Universitas Telkom |

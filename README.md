@@ -6,11 +6,21 @@
 Kelompok 13 · TK-48-07 · Tahun Akademik 2026/2027<br>
 S1 Teknik Komputer · Fakultas Teknik Elektro · Universitas Telkom
 
+## Tim pengembang
+
+| Nama | NIM | Tanggung Jawab |
+|---|---|---|
+| Farid Khaliq Ahmad | 101032400086 | Pengolahan dataset dan ekstraksi fitur |
+| Muhammad Fauzan Firmansyah | 101032430024 | Pengembangan dan evaluasi model pembelajaran mesin |
+| M Khairy Dzzaky Sudrajat | 101032400222 | Pengembangan website dan integrasi model |
+
+## Tentang DeteksiPadi
+
 **DeteksiPadi** adalah aplikasi web yang membandingkan prediksi **Gaussian Naive Bayes** dan **K-Nearest Neighbors (KNN)** dari satu foto daun padi. Unggah foto atau pilih contoh untuk melihat apakah kedua model mengenali salah satu dari empat penyakit atau menilai daun tampak sehat.
 
 [![Coba DeteksiPadi](https://img.shields.io/badge/Coba-DeteksiPadi-12684b?style=for-the-badge)](https://fauzan6222-glitch.github.io/DeteksiPadi/)
 
-[Contoh penggunaan](#coba-dalam-satu-menit) · [Cara kerja](#dari-foto-ke-keputusan) · [Hasil pengujian](#evaluasi-lima-kelas) · [Panduan teknis](#panduan-teknis) · [Tim pengembang](#tim-pengembang) · [Dokumentasi](#dokumentasi-kelompok)
+[Contoh penggunaan](#coba-dalam-satu-menit) · [Cara kerja](#dari-foto-ke-keputusan) · [Hasil pengujian](#evaluasi-lima-kelas) · [Panduan teknis](#panduan-teknis) · [Informasi akademik](#informasi-akademik) · [Dokumentasi](#dokumentasi-kelompok)
 
 ## Mengapa DeteksiPadi dibuat?
 
@@ -216,17 +226,7 @@ python -m src.visualisasi
 
 [Uji peramban](src/uji_web.py) menggunakan server sementara pada jalur /DeteksiPadi/. [Pembuatan grafik](src/visualisasi.py) memakai berkas hasil yang sudah tersedia. [Lihat semua grafik dan metodologi](dokumentasi/arsitektur.md).
 
-## Tim pengembang
-
-**Kelompok 13 · TK-48-07**
-
-| Nama | NIM | Tanggung Jawab |
-|---|---|---|
-| Farid Khaliq Ahmad | 101032400086 | Pengolahan dataset dan ekstraksi fitur |
-| Muhammad Fauzan Firmansyah | 101032430024 | Pengembangan dan evaluasi model pembelajaran mesin |
-| M Khairy Dzzaky Sudrajat | 101032400222 | Pengembangan website dan integrasi model |
-
-### Informasi akademik
+## Informasi akademik
 
 | Keterangan | Detail |
 |---|---|
